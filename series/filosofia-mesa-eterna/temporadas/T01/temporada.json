@@ -1,16 +1,236 @@
 {
   "numero": 1,
-  "titulo": "",
-  "premisa": "",
+  "titulo": "Las primeras voces",
+  "titulo_tentativo": true,
+  "premisa": "PROPUESTA (pendiente del productor). La mesa recibe a sus primeros 16 invitados, desde el Egipto del Reino Antiguo hasta la Grecia de Pitágoras, pasando por Mesopotamia, Irán, la India de las Upanishad y la China de los Zhou. Antes de que existiera la palabra «filosofía», ya se preguntaban qué es un orden justo, si se debe obedecer al poderoso y quién se queda con la riqueza que todos producen.",
   "episodios": [
     {
       "numero": 1,
       "codigo": "T01E01",
       "titulo": "La cena que nunca terminó",
-      "sinopsis": "",
-      "personajes": [],
-      "locaciones": [],
+      "titulo_en": "The Dinner That Never Ended",
+      "sinopsis": "Una mesa sin principio ni fin, una llama que nadie encendió y cientos de sillas vacías. El narrador presenta la condición para sentarse —tener una pregunta que merezca ser discutida— y las preguntas que atravesarán la serie: gobernar, obedecer, la riqueza, la libertad, la verdad. La promesa: la historia de la filosofía también es una historia de la riqueza. Al final suena una puerta y entra el primer invitado, Ptahhotep, que se sienta solo ante la mesa.",
+      "personajes": [
+        "ptahhotep"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": false,
       "tipo": "piloto"
+    },
+    {
+      "numero": 2,
+      "codigo": "T01E02",
+      "titulo": "La primera firma",
+      "titulo_en": "The First Signature",
+      "sinopsis": "Ptahhotep deja su papiro y su lección —escuchar antes de hablar; la codicia como enfermedad sin cura— y se marcha. Entra Enheduanna, hija de Sargón de Acad y suma sacerdotisa en Ur, la primera autora de la historia conocida por su nombre. Poder, templo y palabra: expulsada por una revuelta, escribe para recuperar su lugar.",
+      "personajes": [
+        "ptahhotep",
+        "enheduanna"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 3,
+      "codigo": "T01E03",
+      "titulo": "Para que el fuerte no oprima al débil",
+      "titulo_en": "So That the Strong Do Not Oppress the Weak",
+      "sinopsis": "Hammurabi de Babilonia graba en piedra casi trescientas leyes sobre precios, salarios, intereses y deudas. Dice gobernar para que el fuerte no oprima al débil, pero sus castigos dependen de si eres noble, plebeyo o esclavo. ¿Puede ser justa una ley que no es igual para todos?",
+      "personajes": [
+        "hammurabi"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 4,
+      "codigo": "T01E04",
+      "titulo": "El mundo al revés",
+      "titulo_en": "The World Turned Upside Down",
+      "sinopsis": "El sabio egipcio Ipuur se lamenta: los graneros saqueados, los pobres convertidos en ricos, los nobles con hambre. ¿Crónica de una revolución o poema sobre el miedo de la élite a perder su riqueza? Un episodio para aprender a leer un texto antiguo desde quién lo escribe.",
+      "personajes": [
+        "ipuur"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 5,
+      "codigo": "T01E05",
+      "titulo": "Las riquezas tienen alas",
+      "titulo_en": "Riches Have Wings",
+      "sinopsis": "Amenemope, escriba de las tierras y el grano, enseña a no mover los mojones de los campos ajenos y a preferir la pobreza honesta a la riqueza injusta, que se echa a volar como los gansos. Su texto viajó: pasajes muy parecidos aparecen en el libro bíblico de los Proverbios.",
+      "personajes": [
+        "amenemope"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 6,
+      "codigo": "T01E06",
+      "titulo": "La verdad y la mentira",
+      "titulo_en": "Truth and the Lie",
+      "sinopsis": "Zaratustra canta que el mundo es una lucha entre la verdad y la mentira y que cada persona debe elegir bando: buenos pensamientos, buenas palabras, buenas obras. Defiende al pastor frente al saqueador. Nadie sabe con certeza en qué siglo vivió: sus himnos pasaron de boca en boca durante siglos.",
+      "personajes": [
+        "zaratustra"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 7,
+      "codigo": "T01E07",
+      "titulo": "Tú eres eso",
+      "titulo_en": "You Are That",
+      "sinopsis": "En las Upanishad, Uddalaka Aruni disuelve sal en agua ante su hijo, que vuelve presumido tras doce años de estudio: lo que no se ve está en todas partes, y la esencia de todo es la tuya. Si el yo de cada uno es el de todos, ¿qué valen las jerarquías y las posesiones?",
+      "personajes": [
+        "uddalaka_aruni"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 8,
+      "codigo": "T01E08",
+      "titulo": "Mil vacas con cuernos de oro",
+      "titulo_en": "A Thousand Cows with Golden Horns",
+      "sinopsis": "En la corte del rey Janaka, el premio del debate son mil vacas con oro atado a los cuernos, y Yajnavalkya se las lleva antes de empezar. Después responde a todos y, al hablar del yo, sólo puede decir lo que no es: «ni esto, ni esto». ¿Se puede cobrar por la sabiduría?",
+      "personajes": [
+        "yajnavalkya"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 9,
+      "codigo": "T01E09",
+      "titulo": "La pregunta prohibida",
+      "titulo_en": "The Forbidden Question",
+      "sinopsis": "Gargi Vachaknavi interroga a Yajnavalkya: ¿sobre qué está tejido todo? Pregunta tanto que él le advierte que se le caerá la cabeza. Ella vuelve con dos preguntas afiladas como flechas. La primera mujer de la mesa que desafía en público al sabio más poderoso de la corte.",
+      "personajes": [
+        "gargi",
+        "yajnavalkya"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 10,
+      "codigo": "T01E10",
+      "titulo": "¿Me haría inmortal la riqueza?",
+      "titulo_en": "Would Wealth Make Me Immortal?",
+      "sinopsis": "Antes de retirarse al bosque, Yajnavalkya quiere repartir su fortuna. Maitreyi le pregunta si toda la tierra llena de riquezas la haría inmortal. «No», responde él. Entonces ella pregunta para qué quiere aquello que no la hace inmortal: la pregunta que toda la serie vuelve a hacerse.",
+      "personajes": [
+        "maitreyi",
+        "yajnavalkya"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 11,
+      "codigo": "T01E11",
+      "titulo": "Reyes devoradores de regalos",
+      "titulo_en": "Gift-Devouring Kings",
+      "sinopsis": "Hesíodo, campesino y poeta de Beocia, escribe a su hermano Perses, que le arrebató parte de la herencia sobornando a los jueces. En «Trabajos y días» defiende el trabajo como dignidad, distingue la rivalidad que destruye de la que empuja a trabajar y cuenta cómo la humanidad se fue degradando.",
+      "personajes": [
+        "hesiodo"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 12,
+      "codigo": "T01E12",
+      "titulo": "Graneros llenos",
+      "titulo_en": "Full Granaries",
+      "sinopsis": "Guan Zhong, ministro del estado chino de Qi, hizo de su señor el más poderoso de su tiempo regulando la sal, el hierro y el precio del grano. Se le atribuye una idea rotunda: cuando los graneros están llenos, el pueblo conoce los ritos. ¿Primero la moral o primero la economía?",
+      "personajes": [
+        "guan_zhong"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 13,
+      "codigo": "T01E13",
+      "titulo": "Sacudirse las deudas",
+      "titulo_en": "Shaking Off the Debts",
+      "sinopsis": "Atenas, hacia el 594 a. C.: los campesinos endeudados pierden sus tierras y hasta su libertad. Solón cancela las deudas, prohíbe esclavizar al deudor y presume de haber arrancado las piedras que marcaban hipotecas. No contentó ni a ricos ni a pobres: por primera vez una idea de justicia cambia la economía de una ciudad.",
+      "personajes": [
+        "solon"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 14,
+      "codigo": "T01E14",
+      "titulo": "El sabio que se hizo rico",
+      "titulo_en": "The Sage Who Got Rich",
+      "sinopsis": "Tales de Mileto dijo que el principio de todo es el agua. Aristóteles cuenta que, harto de que le reprocharan su pobreza, alquiló todas las prensas de aceite antes de una gran cosecha y se hizo rico, para demostrar que un filósofo podría enriquecerse si quisiera. Nace la explicación de la naturaleza sin dioses.",
+      "personajes": [
+        "tales"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 15,
+      "codigo": "T01E15",
+      "titulo": "La injusticia de las cosas",
+      "titulo_en": "The Injustice of Things",
+      "sinopsis": "Anaximandro propone que el origen de todo es lo ilimitado y nos deja la frase más antigua conservada de la filosofía griega: las cosas se pagan unas a otras pena y reparación por su injusticia, según el orden del tiempo. El cosmos descrito con el lenguaje de los tribunales y las deudas.",
+      "personajes": [
+        "anaximandro"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
+    },
+    {
+      "numero": 16,
+      "codigo": "T01E16",
+      "titulo": "Todo es número",
+      "titulo_en": "All Is Number",
+      "sinopsis": "Pitágoras no escribió nada, y casi todo lo que se cuenta de él se escribió siglos después. Su comunidad de Crotona, según la tradición, compartía sus bienes y buscaba en los números la armonía del mundo. Separar al Pitágoras real del legendario cierra la temporada; al final, varias puertas suenan a la vez.",
+      "personajes": [
+        "pitagoras"
+      ],
+      "locaciones": [
+        "mesa_eterna"
+      ],
+      "tentativo": true
     }
   ]
 }

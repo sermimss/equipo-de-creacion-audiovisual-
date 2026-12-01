@@ -68,13 +68,46 @@
 - **RD10 — Equidad entre tradiciones.** Las tradiciones no europeas se tratan con el mismo rigor y el mismo respeto que la europea: nombres en su forma correcta (con nota de pronunciación en el glosario), sin exotismo visual ni sonoro, y sin presentar creencias religiosas como hechos ni como errores; se describen como lo que sus seguidores creen o enseñan.
 
 ## 4. Personajes principales (resumen; detalle en personajes.json y personajes/)
-| id | Nombre | Rol | Deseo | Herida/defecto | Arco de temporada |
-|---|---|---|---|---|---|
+| id | Nombre | Rol | Objeto legado (R13) | Estado |
+|---|---|---|---|---|
+| ptahhotep | Ptahhotep | invitado n.º 1 — protagonista del piloto (T01E01); su enseñanza y despedida abren T01E02 |  | confirmado |
+| enheduanna | Enheduanna | invitada n.º 2 (T01E02, tentativo) |  | tentativo |
+| hammurabi | Hammurabi | invitado n.º 3 (T01E03, tentativo) |  | tentativo |
+| ipuur | Ipuur | invitado n.º 4 (T01E04, tentativo) |  | tentativo |
+| amenemope | Amenemope | invitado n.º 5 (T01E05, tentativo) |  | tentativo |
+| zaratustra | Zaratustra | invitado n.º 6 (T01E06, tentativo) |  | tentativo |
+| uddalaka_aruni | Uddalaka Aruni | invitado n.º 7 (T01E07, tentativo) |  | tentativo |
+| yajnavalkya | Yajnavalkya | invitado n.º 8 (T01E08, tentativo); eco previsto en T01E09 y T01E10 |  | tentativo |
+| gargi | Gargi Vachaknavi | invitada n.º 9 (T01E09, tentativo) |  | tentativo |
+| maitreyi | Maitreyi | invitada n.º 10 (T01E10, tentativo) |  | tentativo |
+| hesiodo | Hesíodo | invitado n.º 11 (T01E11, tentativo) |  | tentativo |
+| guan_zhong | Guan Zhong | invitado n.º 12 (T01E12, tentativo) |  | tentativo |
+| solon | Solón | invitado n.º 13 (T01E13, tentativo) — clímax de la temporada |  | tentativo |
+| tales | Tales de Mileto | invitado n.º 14 (T01E14, tentativo) |  | tentativo |
+| anaximandro | Anaximandro | invitado n.º 15 (T01E15, tentativo) |  | tentativo |
+| pitagoras | Pitágoras | invitado n.º 16 (T01E16, tentativo) — cierre de temporada |  | tentativo |
 
 ## 5. Locaciones (resumen; detalle en locaciones.json)
-| id | Nombre | Función dramática | Aparece en |
-|---|---|---|---|
-
+| id | Nombre | Tipo | Función dramática | Aparece en |
+|---|---|---|---|---|
+| mesa_eterna | La mesa eterna | base | Escenario permanente de los 190 episodios: la conversación misma. La mesa es una línea del tiempo (pasado a la izquierda, futuro a la derecha); la llama es el presente y la pregunta; la puerta es la llegada de lo nuevo; el lado vacío de la mesa es el sitio del espectador, que se sienta frente a cada invitado. Nunca cambia (R1-R4): lo que cambia es el estado de sillas y objetos (continuidad) y el mundo que aparece más allá de la oscuridad (R11). | T01E01-T01E16, todos los episodios de T01-T12 |
+| valle_nilo | El valle del Nilo | mundo | Campos y ríos: la riqueza que nace de la tierra y de la crecida (grano, linderos, impuestos) y la pregunta de quién se la queda. Primer mundo que aparece alrededor de la mesa. El oeste (las pirámides, la tierra de los muertos) queda a la izquierda, el lado del pasado. | T01E01 (inserto: campos y ríos), T01E02 (entorno de Ptahhotep), T01E04 (Ipuur: estado de crisis, ver continuidad), T01E05 (Amenemope: linderos y crecida) |
+| palacio_menfis_reino_antiguo | Palacio real de Menfis (Reino Antiguo) | mundo | El poder que aconseja: el lugar donde se aprende a escuchar al superior y a hablar en su presencia. De aquí viene el primer invitado. Su arquitectura (columnas en fila hacia un asiento vacío) rima con la mesa (sillas en fila hacia la oscuridad). | T01E01 (inserto: palacios; los pasos de Ptahhotep antes de entrar), T01E02 (entorno de Ptahhotep: su lección y su despedida), T01E04 (sala del rey ante la que habla Ipuur, uso genérico) |
+| mesopotamia_ciudad_canal | Ciudad-templo de Mesopotamia | mundo | Templo, palacio y granero a la vez: donde la escritura, la religión y la economía (raciones, préstamos con interés, deudas) nacen juntas. Lugar de la palabra con autoridad (Enheduanna, de noche: el dios Luna) y de la ley grabada (Hammurabi, a pleno sol: Shamash, dios de la justicia). | T01E02 (Enheduanna en Ur, de noche), T01E03 (Hammurabi en Babilonia/Sippar, a mediodía) |
+| estepa_irani | La estepa del altiplano iraní | mundo | Un mundo sin palacio ni ciudad: la justicia ya no baja del rey, depende de la elección de cada uno entre verdad y mentira; el pastor que cuida frente al saqueador. Primer espacio abierto y frío tras los valles de Egipto y Mesopotamia. | T01E06 (Zaratustra) |
+| bosque_ashram_vedico | Ermita del bosque (India védica tardía) | mundo | El saber fuera del palacio, de maestro a discípulo y de padre a hijo; y el lugar de la renuncia (Yajnavalkya deja su fortuna y se va al bosque). Humedad, verde y silencio tras la estepa fría. | T01E01 (inserto: los bosques de la India), T01E07 (Uddalaka Aruni), T01E10 (Maitreyi; el bosque al que se retira Yajnavalkya), T02 (Siddhartha Gautama, Mahavira: variante de época) |
+| corte_janaka_videha | La corte del rey Janaka (Videha) | mundo | Donde el saber compite por un premio: la riqueza entra en la discusión filosófica (E08) y el poder pone límites a la pregunta (E09). Las mil vacas con oro en los cuernos son el plano para redes de la temporada. | T01E08 (Yajnavalkya: el debate y el premio, a mediodía), T01E09 (Gargi: el mismo debate, al caer la tarde) |
+| campos_grecia_arcaica | Campos de la Grecia arcaica | mundo | La tierra como herencia, trabajo y deuda: el campo de Hesíodo, ganado con sudor y disputado ante jueces sobornados; y el campo del Ática sembrado de mojones de hipoteca que Solón arrancó. | T01E11 (Hesíodo: Ascra, al pie del Helicón, invierno), T01E13 (Solón: el Ática con mojones de hipoteca, al alba; variante en continuidad) |
+| ciudad_china_zhou | Ciudad amurallada de la China Zhou | mundo | El Estado como administrador de la riqueza (graneros, sal, hierro, precios) y los caminos por los que los sabios iban de corte en corte mientras los reinos se hacían la guerra. | T01E01 (inserto: los caminos de China), T01E12 (Guan Zhong: Linzi, capital de Qi), T02 (Laozi, Confucio, Sunzi, Mozi), T03 (Shang Yang, Mencio, Xunzi, Han Feizi) |
+| mileto_puerto_arcaico | El puerto de Mileto (Jonia arcaica) | mundo | La ciudad comercial: comercio, moneda y viajes que abren el mundo; aquí se intenta por primera vez explicar la naturaleza sin dioses, y aquí el sabio demuestra que podría hacerse rico (las prensas de aceite de Tales). | T01E01 (inserto: ciudades comerciales, templos y mercados), T01E14 (Tales: puerto y olivares, a pleno sol), T01E15 (Anaximandro: el mismo puerto de noche, bajo las estrellas), T02 (Aspasia de Mileto, origen; Heráclito en Éfeso como variante jonia) |
+| costa_magna_grecia | Costa de la Magna Grecia | mundo | Comunidades que se apartan para buscar un orden oculto (el número, el ser) lejos de la metrópoli; el patio de los bienes en común. Cierra la temporada mirando al cielo: el orden del cosmos como respuesta a la pregunta por la justicia. | T01E16 (Pitágoras: Crotona), T02 (Parménides y Zenón en Elea; Empédocles en Agrigento: variantes) |
+| agora_atenas_clasica | El ágora de Atenas (siglo V a. C.) | mundo | La plaza: la verdad discutida en público, la democracia, el mercado y la enseñanza pagada; el lugar donde la pregunta baja a la calle. | T01E01 (inserto: las plazas de Grecia), T02 (Anaxágoras, Protágoras, Aspasia, Sócrates), T03 (Platón, Jenofonte, Diógenes, Aristóteles, Epicuro, Zenón de Citio: variante helenística) |
+| scriptorium_monasterio | Scriptorium de un monasterio medieval | mundo | Monasterios y bibliotecas: el saber copiado, guardado y vigilado; la razón bajo la protección (y el control) de la fe. | T01E01 (inserto: monasterios medievales y bibliotecas), T05 (Anselmo, Abelardo, Eloísa, Hildegarda), T06 (Eckhart: variante gótica) |
+| aula_universidad_medieval | Aula de una universidad medieval | mundo | La universidad: el saber convertido en profesión y en disputa reglada; allí se discuten el precio justo, la usura y a quién pertenece la moneda. | T01E01 (inserto: universidades europeas), T06 (Tomás de Aquino, Ockham, Oresme), T07 (Vitoria en Salamanca: variante) |
+| fabrica_textil_industrial | Fábrica textil de la Revolución Industrial | mundo | El estruendo de las fábricas: la riqueza de las máquinas y la pregunta de quién se la queda; el trabajo convertido en mercancía. | T01E01 (inserto: fábricas y sociedades industriales), T10 (Owen, Ricardo, Flora Tristán, Marx), T11 (Simone Weil: variante de fábrica de los años treinta) |
+| calle_revolucion_paris | Calle de París en revolución | mundo | Las voces de las revoluciones: el momento en que las ideas de la mesa salen a la calle y derriban un orden. | T01E01 (inserto: las revoluciones), T09 (Olympe de Gouges, Condorcet, Paine), T10 (Proudhon, 1848: variante) |
+| parque_bolsa | Parqué de una bolsa de valores | mundo | El ruido de las bolsas financieras: la riqueza convertida en papel y en expectativa; especulación, pánico y confianza. | T01E01 (inserto: bolsas financieras), T11 (Veblen, Keynes: el crack de 1929), T12 (Hayek, Friedman) |
+| metropoli_red_digital | La metrópoli conectada | mundo | El murmullo de millones de personas conectadas: la técnica que multiplica las voces y la pregunta del piloto (¿pensamos mejor o sólo tenemos herramientas más poderosas?). Es el contrapunto final de la llama pequeña: millones de luces frías frente a una sola cálida. | T01E01 (inserto: redes digitales), T12 (Jonas, Sen, Byung-Chul Han; Turing en el cierre de la serie) |
 ## 6. Estilo visual (resumen; detalle en estilo.json)
 > BORRADOR del director de arte (2026-12-01), pendiente de aprobación del productor. Explicación completa y dos alternativas en `estilo.md`.
 
@@ -86,8 +119,28 @@
 ## 7. Glosario y nombres (ES → EN)
 | Español | English | Nota de pronunciación |
 |---|---|---|
+| FILOSOFÍA: La mesa eterna de las ideas | PHILOSOPHY: The Eternal Table of Ideas | |
+| La mesa eterna | The Eternal Table | |
+| La llama | The flame | |
+| Ptahhotep | Ptahhotep | (la fija el director de voz) |
+| Enheduanna | Enheduanna | (la fija el director de voz) |
+| Hammurabi | Hammurabi | (la fija el director de voz) |
+| Ipuur | Ipuwer | (la fija el director de voz) |
+| Amenemope | Amenemope | (la fija el director de voz) |
+| Zaratustra | Zarathustra | (la fija el director de voz) |
+| Uddalaka Aruni | Uddalaka Aruni | (la fija el director de voz) |
+| Yajnavalkya | Yajnavalkya | (la fija el director de voz) |
+| Gargi Vachaknavi | Gargi Vachaknavi | (la fija el director de voz) |
+| Maitreyi | Maitreyi | (la fija el director de voz) |
+| Hesíodo | Hesiod | (la fija el director de voz) |
+| Guan Zhong | Guan Zhong | (la fija el director de voz) |
+| Solón | Solon | (la fija el director de voz) |
+| Tales de Mileto | Thales of Miletus | (la fija el director de voz) |
+| Anaximandro | Anaximander | (la fija el director de voz) |
+| Pitágoras | Pythagoras | (la fija el director de voz) |
 
 ## 8. Historial de cambios
 | Fecha | Cambio | Motivo | Aprobó |
 |---|---|---|---|
 | 2026-12-01 | Borrador de secciones 1-3 (identidad, reglas del mundo R1-R15, reglas narrativas N1-N5 y rigor documental RD1-RD10) | Serie nueva; propuesta del planeador de temporada | pendiente (productor) |
+| 2026-12-01 | Secciones 4, 5 y 7 (resúmenes de personajes, locaciones y glosario) completadas por el Showrunner; sección 6 (estilo «Claroscuro de la llama») por el director de arte | Cierre de fase 1 | pendiente (productor) |

@@ -40,6 +40,11 @@ Los cambios que pida el productor se enrutan al agente responsable y se vuelve a
 - Invoca a los subagentes con la herramienta Agent (`subagent_type` = nombre del agente), uno detrás de otro,
   pasándoles: serie (slug y ruta), código de episodio, qué deben hacer y qué archivos leer. Los subagentes no
   se ven entre sí: el contexto viaja en los archivos y en la bitácora.
+- Si la sesión no tiene registrados los agentes del repo (error "Agent type not found", típico cuando el repo
+  se añadió con la sesión ya iniciada), usa `subagent_type: general-purpose` y empieza el prompt con:
+  "Tu rol: <AGENTE>. Lee primero tu definición `.claude/agents/<agente>.md` y síguela al pie de la letra."
+- Ejecuta en paralelo sólo agentes que escriban archivos distintos (p. ej. disenador-personajes y escenografo);
+  nunca dos agentes que editen el mismo archivo a la vez.
 - Entre agentes, lee su entrega y decide si pasa al siguiente o vuelve (máx. 2 rondas; luego decides tú o
   preguntas al productor).
 - Las herramientas están en `herramientas/` (Python 3, requiere `requests` y `Pillow`). Ejecuta desde la raíz.

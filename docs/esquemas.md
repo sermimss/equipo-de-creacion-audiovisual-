@@ -31,6 +31,10 @@ Las rutas dentro de los JSON de la serie son **relativas a la carpeta de la seri
 ```
 - `referencias` la rellena `generar_referencias.py` (la hoja va primero). `referencias_usuario` son imágenes que aporta el productor.
 - `rasgos_inmutables` son la lista de comprobación del supervisor de continuidad.
+- Campos opcionales (las herramientas no los leen, son para el equipo):
+  - `tentativo`: `true` mientras el productor no confirme al personaje (y en locaciones/episodios, lo mismo).
+  - `objeto_legado`: objeto que el invitado deja sobre la mesa (`{"nombre": "…", "descripcion_visual": "…en inglés…", "episodio": "T01E02"}`).
+    No es rasgo inmutable: el personaje lo trae al llegar y luego queda en la mesa; su estado se sigue en `continuidad.md`.
 
 ## locaciones.json
 ```json

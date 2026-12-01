@@ -1,3 +1,446 @@
 {
-  "personajes": []
+  "personajes": [
+    {
+      "id": "ptahhotep",
+      "nombre": "Ptahhotep",
+      "nombre_en": "Ptahhotep",
+      "rol": "invitado n.º 1 — protagonista del piloto (T01E01); su enseñanza y despedida abren T01E02",
+      "tentativo": false,
+      "edad": "anciano, unos 80 años visibles (el epílogo de las Máximas le atribuye 110, edad ideal egipcia, no dato biográfico)",
+      "descripcion_visual": "Very old Egyptian man of the Old Kingdom (Fifth Dynasty, c. 2400 BC), around 80, tall but thin and slightly stooped, dignified and unhurried. Long lean limbs, sinewy forearms with visible veins, bony shoulders and collarbones. Deep warm brown, sun-weathered skin. Long narrow face deeply lined with wrinkles, hollow cheeks, high cheekbones, long straight nose, thin lips set in a faint patient smile, large calm dark-brown eyes under heavy wrinkled lids, a thin line of green malachite eye paint beneath each eye. Completely clean-shaven, no beard or moustache. Wears a short close-fitting black wig of small tiered curls that frames the face and ends just below the ears. Hands long and slender, usually resting calmly.",
+      "vestuario": "Plain unpleated white linen kilt wrapped high above the waist and reaching mid-calf, closed with a visible knot at the front; a thin plain white linen shawl draped over the left shoulder, right shoulder and arm bare; a broad usekh collar of several rows of small turquoise-green and blue faience beads, his only jewelry; barefoot. Props: a long plain wooden official's staff, taller than him, held in the left hand; on arrival (T01E01 and the start of T01E02) a closed papyrus roll in the right hand, tied with linen cord and sealed with a lump of grey Nile-mud clay bearing an illegible seal impression. Never: crown, nemes headcloth, uraeus, false beard, heavy gold, leopard skin, or New Kingdom pleated robes.",
+      "rasgos_inmutables": [
+        "very old, thin, clean-shaven face with deep wrinkles and hollow cheeks",
+        "short close-fitting black wig of small tiered curls ending just below the ears",
+        "broad usekh collar of turquoise-green and blue faience beads",
+        "plain white linen mid-calf kilt tied high with a front knot, white shawl over the left shoulder, right shoulder bare",
+        "thin green malachite line beneath each eye",
+        "barefoot"
+      ],
+      "paleta_personaje": "white linen, turquoise-green faience, deep warm brown skin, black wig",
+      "personalidad": "sereno, paciente, cortés, con ironía suave ante la vanidad; habla con la medida de quien pasó la vida ante el poder",
+      "voz_imitada": "un poco más grave y lenta, cálida, con pausas de anciano que no tiene prisa; sin temblor exagerado",
+      "voice_settings_imitacion": {"stability": 0.55, "style": 0.3},
+      "objeto_legado": {
+        "es": "Rollo de papiro cerrado, atado con cordel de lino y sellado con barro del Nilo (lo deja al despedirse, apertura de T01E02).",
+        "descripcion_visual": "A closed papyrus roll about the length of a forearm, pale straw-colored, tied around the middle with a thin linen cord and sealed with a lump of grey Nile-mud clay bearing a worn, illegible cylinder-seal impression. Never opened, no visible writing.",
+        "se_deja_en": "T01E02"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "enheduanna",
+      "nombre": "Enheduanna",
+      "nombre_en": "Enheduanna",
+      "rol": "invitada n.º 2 (T01E02, tentativo)",
+      "tentativo": true,
+      "edad": "unos 40 años",
+      "descripcion_visual": "Akkadian woman of the 23rd century BC, around 40, high priestess of the moon god at Ur, slender, medium height, very upright and regal. Olive-tan skin. Oval face, strong straight nose, full lips, large almond-shaped dark eyes under thick dark brows, steady commanding gaze. Long thick black hair gathered into a single heavy plait that hangs down her back below the shoulder blades.",
+      "vestuario": "Ankle-length cream-white wool robe made of horizontal tiered flounces of long fleecy tufts (kaunakes style, as on the alabaster Disk of Enheduanna), wrapped around the body and over the left shoulder, right arm bare; a round cap with a thick rolled brim, the brim bound with a deep lapis-blue band; necklace of alternating lapis lazuli and carnelian beads; barefoot. Prop on arrival: a cut reed stylus with a wedge-shaped tip held in the right hand.",
+      "rasgos_inmutables": [
+        "round cap with a thick rolled brim bound with a lapis-blue band",
+        "ankle-length cream tiered fleecy-flounced wool robe over the left shoulder, right arm bare",
+        "long thick black plait hanging down her back",
+        "necklace of lapis lazuli and carnelian beads"
+      ],
+      "paleta_personaje": "cream wool, lapis blue, carnelian orange-red, olive-tan skin",
+      "personalidad": "orgullosa, intensa, devota, combativa; convierte la herida del exilio en himno",
+      "voz_imitada": "un poco más firme y solemne, con cadencia de himno; frases que se elevan al final",
+      "voice_settings_imitacion": {"stability": 0.4, "style": 0.45},
+      "objeto_legado": {
+        "es": "Cálamo de caña para escribir sobre arcilla.",
+        "descripcion_visual": "A single cut reed stylus, pale golden-beige, as long as a hand, with a sharp wedge-shaped tip.",
+        "se_deja_en": "T01E02"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "hammurabi",
+      "nombre": "Hammurabi",
+      "nombre_en": "Hammurabi",
+      "rol": "invitado n.º 3 (T01E03, tentativo)",
+      "tentativo": true,
+      "edad": "unos 60 años",
+      "descripcion_visual": "Babylonian king of the 18th century BC, around 60, tall, broad-chested and powerful, slightly heavy with age, stern and immovable. Olive-brown skin. Broad face, heavy brows, large straight nose, deep-set dark eyes, firm closed mouth. Very long rectangular black beard streaked with grey, arranged in neat horizontal rows of tight ringlets and reaching mid-chest; moustache in rows of curls; hair gathered in a low knot at the nape beneath the cap (iconography of the top relief of the Code of Hammurabi stele).",
+      "vestuario": "Ankle-length robe of dark indigo-blue wool wrapped spirally around the body with a fringed border, passing over the left shoulder, right shoulder and arm bare; a tall domed royal cap with a thick wide rolled brim, in dark brown felt; one heavy plain gold bracelet on the right wrist; plain leather sandals. Prop on arrival: a polished black stone weight carved in the shape of a sleeping duck with its head turned back onto its body, held in the right hand.",
+      "rasgos_inmutables": [
+        "very long rectangular black-and-grey beard in horizontal rows of ringlets",
+        "tall domed dark-brown royal cap with a thick rolled brim",
+        "dark indigo-blue fringed wool robe over the left shoulder, right shoulder bare",
+        "heavy plain gold bracelet on the right wrist",
+        "stern heavy-browed face, broad powerful build"
+      ],
+      "paleta_personaje": "dark indigo-blue, dark brown, gold, olive-brown skin, black-grey beard",
+      "personalidad": "autoritario, metódico, seguro de su legitimidad; se presenta como pastor de su pueblo",
+      "voz_imitada": "más grave y autoritaria, con ritmo de proclama y pausas de quien no espera réplica",
+      "voice_settings_imitacion": {"stability": 0.5, "style": 0.4},
+      "objeto_legado": {
+        "es": "Pesa mesopotámica de piedra en forma de pato.",
+        "descripcion_visual": "A palm-sized polished black diorite weight shaped like a sleeping duck with its head turned back along its body, smooth surface, no inscription visible.",
+        "se_deja_en": "T01E03"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "ipuur",
+      "nombre": "Ipuur",
+      "nombre_en": "Ipuwer",
+      "rol": "invitado n.º 4 (T01E04, tentativo)",
+      "tentativo": true,
+      "edad": "unos 55 años",
+      "descripcion_visual": "Middle Kingdom Egyptian sage around 55, stocky and heavy-set, broad shoulders, slight paunch, weary posture. Warm brown skin. Careworn face in the manner of late Middle Kingdom royal statues: heavy-lidded deep-set eyes with pronounced bags beneath, deep furrows across the forehead and from nose to mouth, downturned mouth, large prominent ears. Clean-shaven. Shoulder-length straight black wig tucked behind the ears so that the ears stand out in front of it.",
+      "vestuario": "Ankle-length high-waisted kilt of coarse unbleached sand-beige linen tied just under the chest; a matching sand-beige linen cloak wrapped over both shoulders; a single strand of orange carnelian beads at the throat; plain woven papyrus-fiber sandals. Prop on arrival: a cracked unglazed reddish clay grain jar held against his chest with both arms.",
+      "rasgos_inmutables": [
+        "careworn face: heavy-lidded eyes with bags beneath, deep furrows, downturned mouth",
+        "large prominent ears in front of a shoulder-length straight black wig tucked behind them",
+        "sand-beige unbleached linen: ankle-length kilt tied under the chest and cloak over both shoulders",
+        "single strand of orange carnelian beads at the throat",
+        "stocky, heavy-set build"
+      ],
+      "paleta_personaje": "sand beige, carnelian orange, warm brown skin, black wig",
+      "personalidad": "angustiado, elocuente, nostálgico del orden; mira el caos desde arriba y teme perder",
+      "voz_imitada": "un punto más grave y quebrada, de lamento contenido; frases que caen al final",
+      "voice_settings_imitacion": {"stability": 0.35, "style": 0.5},
+      "objeto_legado": {
+        "es": "Jarra de grano de barro, rota.",
+        "descripcion_visual": "An unglazed reddish-brown clay storage jar about knee-high, with a long jagged crack and a missing piece at the rim, a few grains of barley spilled at its base.",
+        "se_deja_en": "T01E04"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "amenemope",
+      "nombre": "Amenemope",
+      "nombre_en": "Amenemope",
+      "rol": "invitado n.º 5 (T01E05, tentativo)",
+      "tentativo": true,
+      "edad": "unos 50 años",
+      "descripcion_visual": "Late New Kingdom Egyptian scribe and overseer of lands and grain, around 50, medium height, lean, upright scribal bearing, narrow shoulders. Light-to-medium brown skin. Fine-boned oval face, narrow nose, thin arched eyebrows, attentive eyes outlined in black kohl extended in a short line toward the temples, faint smile lines. Head completely shaven, smooth and bare; clean-shaven face.",
+      "vestuario": "Long, finely pleated semi-transparent white linen robe with short flared pleated sleeves, worn over an opaque knee-length white linen kilt; a red linen sash tied at the waist with its ends hanging down the front; a slim rectangular wooden scribe's palette with two ink wells (one red, one black) and reed pens, hanging from a cord over the left shoulder; white papyrus sandals. Prop on arrival: a coil of knotted palm-fiber surveyor's rope held in the right hand.",
+      "rasgos_inmutables": [
+        "clean-shaven bald head",
+        "finely pleated semi-transparent white linen robe with short flared sleeves",
+        "red linen sash at the waist with hanging ends",
+        "wooden scribe's palette hanging on a cord over the left shoulder",
+        "black kohl eye lines extended toward the temples"
+      ],
+      "paleta_personaje": "pleated white, red sash, wood brown, light-medium brown skin",
+      "personalidad": "prudente, honrado, contenido; desconfía de toda ambición; maestro paciente",
+      "voz_imitada": "un poco más suave y precisa, de maestro que dicta despacio a un alumno",
+      "voice_settings_imitacion": {"stability": 0.5, "style": 0.3},
+      "objeto_legado": {
+        "es": "Cuerda de agrimensor anudada.",
+        "descripcion_visual": "A neat coil of brown palm-fiber rope with knots tied at regular intervals, as used by Egyptian land surveyors.",
+        "se_deja_en": "T01E05"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "zaratustra",
+      "nombre": "Zaratustra",
+      "nombre_en": "Zarathustra",
+      "rol": "invitado n.º 6 (T01E06, tentativo)",
+      "tentativo": true,
+      "edad": "unos 50 años",
+      "descripcion_visual": "Ancient Iranian priest-poet from a pastoral society of the eastern Iranian lands (date very uncertain), around 50, tall, lean and strong, long-limbed. Light olive skin weathered by wind and sun. Long narrow face, high forehead, aquiline nose, deep-set intense dark eyes under thick brows. Long dark-brown hair streaked with grey falling past the shoulders, long full untrimmed dark-brown beard streaked with grey reaching the chest. Bareheaded.",
+      "vestuario": "Long-sleeved knee-length tunic of plain white wool, belted at the waist with a thin white wool cord tied in front; loose white wool trousers tucked into soft brown leather boots; an undyed oatmeal-brown felted wool cloak over the shoulders. No headwear, no jewelry, no halo, no Sasanian crown or Persian court dress. Prop on arrival: a bundle of thin straight tamarisk twigs bound together (barsom), held upright in the left hand.",
+      "rasgos_inmutables": [
+        "long dark-brown hair and long untrimmed dark-brown beard, both streaked with grey",
+        "white long-sleeved knee-length wool tunic belted with a thin white cord, over white trousers",
+        "undyed oatmeal-brown felted wool cloak",
+        "soft brown leather boots",
+        "bareheaded, never a halo"
+      ],
+      "paleta_personaje": "white wool, oatmeal brown, dark brown hair, light olive skin",
+      "personalidad": "visionario, apasionado, exigente; obliga a elegir; protector del que cuida el ganado",
+      "voz_imitada": "un poco más alta e intensa, con cadencia de canto ritual",
+      "voice_settings_imitacion": {"stability": 0.35, "style": 0.5},
+      "objeto_legado": {
+        "es": "Haz de varillas rituales (barsom).",
+        "descripcion_visual": "A bundle of about a dozen thin straight tamarisk twigs, pale brown, bound together near the middle with a twist of plant fiber.",
+        "se_deja_en": "T01E06"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "uddalaka_aruni",
+      "nombre": "Uddalaka Aruni",
+      "nombre_en": "Uddalaka Aruni",
+      "rol": "invitado n.º 7 (T01E07, tentativo)",
+      "tentativo": true,
+      "edad": "unos 65 años",
+      "descripcion_visual": "Late Vedic Indian brahmin teacher, around 65, thin and wiry, bony shoulders, upright and composed. Deep brown skin. Long narrow face, prominent cheekbones, long thin nose, deep-set dark eyes both kind and piercing. Long white hair coiled in a topknot on the crown of the head; long thin flowing white beard reaching mid-chest.",
+      "vestuario": "Unstitched garments only: a plain off-white undyed cotton lower cloth wrapped to the ankles and an off-white cotton upper cloth over the left shoulder; a black-and-tawny blackbuck antelope skin draped over the left shoulder and down the back; a thin white cotton sacred thread running diagonally across the chest from the left shoulder; barefoot. Prop on arrival: a round unglazed red-brown clay bowl filled with clear water, held in both hands.",
+      "rasgos_inmutables": [
+        "long thin white beard and white hair in a topknot on the crown",
+        "black-and-tawny antelope skin over the left shoulder and back",
+        "off-white unstitched cotton lower cloth and upper cloth",
+        "thin white sacred thread across the chest",
+        "thin wiry old man, barefoot"
+      ],
+      "paleta_personaje": "off-white cotton, black and tawny antelope skin, deep brown skin, white hair",
+      "personalidad": "paternal, paciente, pedagógico; enseña con objetos humildes; firme ante la soberbia",
+      "voz_imitada": "algo más pausada y paternal, con la paciencia de quien repite una lección; sonrisa leve",
+      "voice_settings_imitacion": {"stability": 0.5, "style": 0.3},
+      "objeto_legado": {
+        "es": "Cuenco de barro con agua salada.",
+        "descripcion_visual": "A round unglazed red-brown clay bowl filled to just below the rim with perfectly clear water; nothing visible inside. Always the same water level.",
+        "se_deja_en": "T01E07"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "yajnavalkya",
+      "nombre": "Yajnavalkya",
+      "nombre_en": "Yajnavalkya",
+      "rol": "invitado n.º 8 (T01E08, tentativo); eco previsto en T01E09 y T01E10",
+      "tentativo": true,
+      "edad": "unos 50 años",
+      "descripcion_visual": "Late Vedic Indian sage at the height of his fame at King Janaka's court, around 50, tall, broad-shouldered and robust, well-fed, confident upright stance with the chin slightly raised. Medium brown skin. Strong square face, broad nose, full lips with a faint self-assured smile, bright quick dark eyes, thick black eyebrows. Black hair with grey at the temples gathered into a thick topknot on the crown; full thick neatly combed black beard with a few grey streaks, chest length.",
+      "vestuario": "Unstitched garments: an ankle-length white cotton lower cloth and a turmeric-yellow cotton upper cloth draped over the left shoulder and around the torso; a flat round gold nishka disc hanging on a cord at the center of the chest; plain gold ear ornaments; a thin white sacred thread across the chest; barefoot. Prop on arrival: a single curved cow horn with small flat pieces of gold tied to it with cord.",
+      "rasgos_inmutables": [
+        "thick black beard with grey streaks and a black topknot",
+        "turmeric-yellow upper cloth over a white lower cloth",
+        "flat round gold nishka disc pendant at the center of the chest",
+        "plain gold ear ornaments",
+        "tall, robust, broad-shouldered build"
+      ],
+      "paleta_personaje": "turmeric yellow, white, gold, medium brown skin, black hair",
+      "personalidad": "brillante, seguro, provocador, irónico; disfruta ganando; capaz de renunciar a todo al final",
+      "voz_imitada": "algo más rápida y segura, con un deje de ironía de quien ya sabe la respuesta",
+      "voice_settings_imitacion": {"stability": 0.35, "style": 0.45},
+      "objeto_legado": {
+        "es": "Cuerno de vaca con piezas de oro atadas (propuesta: «piezas de oro atadas» en vez de «lámina», más fiel a Brihadaranyaka 3.1; a verificar).",
+        "descripcion_visual": "A single curved pale cow horn with three small flat pieces of gold tied to it with a thin cord, glinting.",
+        "se_deja_en": "T01E08"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "gargi",
+      "nombre": "Gargi Vachaknavi",
+      "nombre_en": "Gargi Vachaknavi",
+      "rol": "invitada n.º 9 (T01E09, tentativo)",
+      "tentativo": true,
+      "edad": "unos 40 años",
+      "descripcion_visual": "Late Vedic Indian woman scholar, around 40, tall and slender, very straight posture, chin forward as if about to ask. Medium-dark brown skin. Long oval face, high forehead, sharp straight nose, thin determined lips, intense narrow dark eyes under straight brows. Long black hair in a single tight braid brought forward over the right shoulder, reaching the waist.",
+      "vestuario": "Unstitched garments: an ankle-length rust-red madder-dyed cotton lower cloth wrapped and tucked at the waist, and a matching rust-red upper cloth drawn diagonally across the chest and over the left shoulder; no jewelry at all; barefoot. Prop on arrival: two small leaf-shaped iron arrowheads held in her open right palm.",
+      "rasgos_inmutables": [
+        "single long tight black braid over the right shoulder",
+        "rust-red unstitched cotton garments, upper cloth across the chest and over the left shoulder",
+        "tall, slender, very straight posture",
+        "sharp straight nose and intense narrow eyes",
+        "no jewelry"
+      ],
+      "paleta_personaje": "rust red, medium-dark brown skin, black hair",
+      "personalidad": "incisiva, audaz, tenaz, precisa; no se deja intimidar; respeta al rival que responde bien",
+      "voz_imitada": "un poco más rápida y cortante, preguntas que suben de tono; nunca chillona",
+      "voice_settings_imitacion": {"stability": 0.35, "style": 0.45},
+      "objeto_legado": {
+        "es": "Dos puntas de flecha.",
+        "descripcion_visual": "Two small leaf-shaped dark iron arrowheads lying side by side, points facing the same direction.",
+        "se_deja_en": "T01E09"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "maitreyi",
+      "nombre": "Maitreyi",
+      "nombre_en": "Maitreyi",
+      "rol": "invitada n.º 10 (T01E10, tentativo)",
+      "tentativo": true,
+      "edad": "unos 30 años",
+      "descripcion_visual": "Late Vedic Indian woman, around 30, petite, soft-featured, serene and very still, head slightly tilted forward as if listening. Warm medium-brown skin. Round face, large wide-set dark eyes, gently arched brows, small full mouth. Long black hair parted in the middle and gathered loosely at the nape.",
+      "vestuario": "Unstitched garments: an ankle-length undyed cream cotton lower cloth and a cream cotton upper cloth draped over the back of the head and both shoulders like a light veil, both with a narrow indigo-blue border; bare wrists, bare neck, no jewelry worn; barefoot. Prop on arrival: a single heavy plain gold bracelet held in her open palm, never worn.",
+      "rasgos_inmutables": [
+        "cream cotton upper cloth draped over the back of her head and shoulders, with a narrow indigo-blue border",
+        "long black hair parted in the middle",
+        "bare wrists and neck, never wears jewelry",
+        "petite build, round soft face, large wide-set eyes"
+      ],
+      "paleta_personaje": "cream, narrow indigo-blue border, warm medium-brown skin, black hair",
+      "personalidad": "serena, reflexiva, firme sin dureza; prefiere la pregunta verdadera a la herencia",
+      "voz_imitada": "un poco más baja y lenta, muy serena; preguntas dichas casi en voz baja",
+      "voice_settings_imitacion": {"stability": 0.55, "style": 0.3},
+      "objeto_legado": {
+        "es": "Brazalete de oro dejado a un lado, sin estrenar.",
+        "descripcion_visual": "A single heavy plain gold bracelet lying on its side, polished and unworn.",
+        "se_deja_en": "T01E10"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "hesiodo",
+      "nombre": "Hesíodo",
+      "nombre_en": "Hesiod",
+      "rol": "invitado n.º 11 (T01E11, tentativo)",
+      "tentativo": true,
+      "edad": "unos 50 años",
+      "descripcion_visual": "Archaic Greek farmer-poet from Boeotia, around 50, lean and sinewy, slightly hunched shoulders, big rough hands of a field worker. Deeply sun-tanned, weather-beaten olive skin. Gaunt lined face (after the so-called Pseudo-Seneca bust type often identified with Hesiod): sunken cheeks, furrowed brow, small sharp eyes, lips slightly parted. Unkempt shaggy dark-brown hair flecked with grey, thin straggly grey-flecked beard.",
+      "vestuario": "Short knee-length tunic of coarse undyed brown wool, belted with a leather thong; a rough cape of stitched goatskins with the hair outward over the shoulders; simple ox-hide sandals. Props: a plain laurel-wood staff in the left hand; on arrival, an iron sickle tucked into his belt.",
+      "rasgos_inmutables": [
+        "gaunt weather-beaten face with straggly grey-flecked beard and unkempt shaggy hair",
+        "short coarse brown wool tunic belted with a leather thong",
+        "goatskin cape with the hair outward over the shoulders",
+        "big rough farmer's hands"
+      ],
+      "paleta_personaje": "earth brown, goat-hair grey-brown, deep tan skin",
+      "personalidad": "áspero, sentencioso, trabajador, resentido con los poderosos corruptos; moralista de refranes",
+      "voz_imitada": "un poco más áspera y directa, con un punto de queja campesina",
+      "voice_settings_imitacion": {"stability": 0.4, "style": 0.45},
+      "objeto_legado": {
+        "es": "Hoz de hierro.",
+        "descripcion_visual": "A curved dark iron sickle blade with a worn wooden handle, edge slightly nicked from use.",
+        "se_deja_en": "T01E11"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "guan_zhong",
+      "nombre": "Guan Zhong",
+      "nombre_en": "Guan Zhong",
+      "rol": "invitado n.º 12 (T01E12, tentativo)",
+      "tentativo": true,
+      "edad": "unos 60 años",
+      "descripcion_visual": "Chinese statesman of the Spring and Autumn period (7th century BC), chief minister of the state of Qi, around 60, medium height, solid, composed and shrewd. Light-to-medium warm skin. Broad oval face, high cheekbones, calm narrow calculating eyes, deep laugh lines, a thin drooping black-and-grey moustache and a long thin goatee. Black hair streaked with grey gathered in a topknot on the crown.",
+      "vestuario": "Long Zhou-style robe with a crossed collar closing right over left, very wide sleeves, of black silk with broad vermilion-red borders at the collar, cuffs and hem; a wide black sash at the waist with a long pendant of pale green jade pieces hanging at the front; a small black lacquered cap over the topknot pierced by a long hairpin; black cloth shoes. Never: Qing queue, mandarin square, Ming or Qing court dress, purple. Prop on arrival: a small hemp sack of coarse grey salt and a small rough lump of dark iron.",
+      "rasgos_inmutables": [
+        "small black lacquered cap over a topknot, pierced by a long hairpin",
+        "thin drooping moustache and long thin goatee, black streaked with grey",
+        "black silk cross-collared robe closing right over left, wide sleeves, vermilion borders",
+        "pale green jade pendant hanging from a wide black sash"
+      ],
+      "paleta_personaje": "black silk, vermilion red, pale jade green, warm skin",
+      "personalidad": "pragmático, calculador, leal al Estado, irónico con los moralistas; piensa en graneros antes que en sermones",
+      "voz_imitada": "algo más medida y seca, de consejero que va haciendo cuentas",
+      "voice_settings_imitacion": {"stability": 0.5, "style": 0.35},
+      "objeto_legado": {
+        "es": "Saquito de sal junto a una pieza de hierro (el hierro, a verificar por fechas; ver ficha).",
+        "descripcion_visual": "A small tied hemp sack spilling a little coarse grey salt, beside a rough fist-sized lump of dark iron.",
+        "se_deja_en": "T01E12"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "solon",
+      "nombre": "Solón",
+      "nombre_en": "Solon",
+      "rol": "invitado n.º 13 (T01E13, tentativo) — clímax de la temporada",
+      "tentativo": true,
+      "edad": "unos 45 años",
+      "descripcion_visual": "Archaic Athenian aristocrat, poet and lawgiver (c. 594 BC), around 45, tall, athletic but mature, upright statesman's bearing. Olive skin. Long straight nose continuing the line of the forehead, strong brow, thoughtful dark eyes, full lips. Long wavy dark-brown hair bound with a thin fillet around the head and falling to the shoulders; full neatly trimmed dark-brown beard with a few grey hairs.",
+      "vestuario": "Ankle-length fine white linen chiton, over which a deep crimson wool himation is wrapped around the body and over the left shoulder, edged with a narrow black meander border; plain leather sandals. Prop on arrival: a rough uprooted grey limestone boundary stone (horos), small enough to carry in both arms, with dark earth still clinging to its base and no inscription.",
+      "rasgos_inmutables": [
+        "long wavy dark-brown hair bound with a thin fillet, falling to the shoulders",
+        "full neatly trimmed dark-brown beard",
+        "deep crimson himation with a narrow black meander border over a long white linen chiton",
+        "tall upright statesman's bearing"
+      ],
+      "paleta_personaje": "deep crimson, white linen, black meander, olive skin, dark-brown hair",
+      "personalidad": "mesurado, orgulloso de su obra, poeta y negociador; acepta no contentar a nadie",
+      "voz_imitada": "un poco más firme y oratoria, con cadencia de verso, como quien se explica ante la asamblea",
+      "voice_settings_imitacion": {"stability": 0.4, "style": 0.45},
+      "objeto_legado": {
+        "es": "Piedra de hipoteca (horos) arrancada, sin inscripción.",
+        "descripcion_visual": "A rough grey limestone marker stone about forearm height, roughly squared, uprooted, dark earth still clinging to its base, surface blank with no carved letters.",
+        "se_deja_en": "T01E13"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "tales",
+      "nombre": "Tales de Mileto",
+      "nombre_en": "Thales of Miletus",
+      "rol": "invitado n.º 14 (T01E14, tentativo)",
+      "tentativo": true,
+      "edad": "unos 60 años",
+      "descripcion_visual": "Ionian Greek sage from Miletus (6th century BC), around 60, slim, neck craned slightly forward from looking at the sky, absent-minded gentle air. Olive skin. High domed forehead with a receding hairline, short curly grey hair at the sides and back, short rounded curly grey beard, crow's feet around bright amused eyes, gentle bemused smile.",
+      "vestuario": "Ankle-length off-white linen chiton under an olive-green Milesian wool himation draped over the left shoulder; simple leather sandals. Prop on arrival: a fresh olive branch with silver-green leaves and a few green-black olives.",
+      "rasgos_inmutables": [
+        "high domed forehead with receding hairline, short curly grey hair at sides and back",
+        "short rounded curly grey beard",
+        "olive-green wool himation over an off-white chiton",
+        "slim build with the neck craned slightly forward"
+      ],
+      "paleta_personaje": "olive green, off-white, olive skin, grey hair",
+      "personalidad": "curioso, distraído, socarrón; no le interesa la riqueza pero sabe que podría tenerla",
+      "voz_imitada": "algo más ligera y divertida, con asombro y una risa contenida",
+      "voice_settings_imitacion": {"stability": 0.35, "style": 0.5},
+      "objeto_legado": {
+        "es": "Rama de olivo con aceitunas (siempre fresca: no se marchita en la mesa).",
+        "descripcion_visual": "A fresh olive branch about forearm length with silver-green leaves and a small cluster of green-black olives, always fresh.",
+        "se_deja_en": "T01E14"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "anaximandro",
+      "nombre": "Anaximandro",
+      "nombre_en": "Anaximander",
+      "rol": "invitado n.º 15 (T01E15, tentativo)",
+      "tentativo": true,
+      "edad": "unos 55 años",
+      "descripcion_visual": "Ionian Greek thinker from Miletus (6th century BC), around 55, sturdy medium build, square shoulders, firm grounded stance. Olive skin. Strong angular face, straight brows, focused penetrating gaze. Thick black hair cut at nape length; dense square-cut black beard with a little grey at the chin.",
+      "vestuario": "Ankle-length off-white linen chiton under a slate-blue woad-dyed wool himation wrapped around the body and over the left shoulder; simple leather sandals. Prop on arrival: a bronze gnomon, a straight bronze rod set upright in a small flat stone base.",
+      "rasgos_inmutables": [
+        "dense square-cut black beard with a little grey at the chin",
+        "thick black nape-length hair",
+        "slate-blue wool himation over an off-white chiton",
+        "sturdy medium build, angular face with a focused gaze"
+      ],
+      "paleta_personaje": "slate blue, off-white, bronze, olive skin, black hair",
+      "personalidad": "audaz, sistemático, abstracto; mide el mundo y lo imagina sin límites",
+      "voz_imitada": "un poco más grave y precisa, de quien mide; frases breves y exactas",
+      "voice_settings_imitacion": {"stability": 0.5, "style": 0.3},
+      "objeto_legado": {
+        "es": "Gnomon (varilla de reloj de sol).",
+        "descripcion_visual": "A straight bronze rod about a hand and a half tall, set upright in a small flat grey stone base, casting a thin shadow.",
+        "se_deja_en": "T01E15"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    },
+    {
+      "id": "pitagoras",
+      "nombre": "Pitágoras",
+      "nombre_en": "Pythagoras",
+      "rol": "invitado n.º 16 (T01E16, tentativo) — cierre de temporada",
+      "tentativo": true,
+      "edad": "unos 60 años",
+      "descripcion_visual": "Greek sage born in Samos who founded a community in Croton (6th century BC), around 60, tall and gaunt, very upright, solemn and still, hieratic. Olive skin. Long narrow face, deep-set grave eyes, long straight nose. Long flowing grey-white beard; hair hidden under a white cloth headwrap (after the Roman Capitoline bust type of Pythagoras).",
+      "vestuario": "All in spotless white linen, following the Pythagorean tradition: ankle-length white linen chiton and a white linen himation wrapped fully around the body, covering both shoulders; a white cloth headwrap wound around the head; barefoot. Prop on arrival: a monochord, a long narrow wooden sound box with a single taut string over a movable bridge.",
+      "rasgos_inmutables": [
+        "white cloth headwrap wound around the head",
+        "long flowing grey-white beard",
+        "spotless white linen chiton and himation covering both shoulders",
+        "tall, gaunt, hieratic posture",
+        "barefoot"
+      ],
+      "paleta_personaje": "pure white linen, grey-white beard, olive skin, warm wood",
+      "personalidad": "solemne, enigmático, carismático, de maestro de comunidad; reservado con lo que enseña",
+      "voz_imitada": "un poco más lenta y ceremonial, con resonancia de iniciación",
+      "voice_settings_imitacion": {"stability": 0.6, "style": 0.3},
+      "objeto_legado": {
+        "es": "Monocordio (caja de resonancia con una cuerda tensada; atribución de la tradición).",
+        "descripcion_visual": "A long narrow wooden sound box in warm brown wood with a single taut gut string stretched over a small movable bridge.",
+        "se_deja_en": "T01E16"
+      },
+      "referencias_usuario": [],
+      "referencias": []
+    }
+  ]
 }

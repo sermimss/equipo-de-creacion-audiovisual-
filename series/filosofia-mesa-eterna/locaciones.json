@@ -13,7 +13,7 @@
         "large worn dark stone floor slabs faintly reflecting the flame",
         "the door: only a tall narrow seam of pale warm light far in the background, behind and to the right of the present chair; never its frame or leaf"
       ],
-      "iluminacion": "Single warm key light from the small central flame (very warm, candle-like color): a tight amber pool on the wood, the present chair and the nearest chairs, falling off quickly into blue-black darkness on both sides, deeper on the left; faces lit softly from below and in front by the flame; a faint pale glow from the door seam in the far background; no other light source, no sky, no ceiling. When an era's world appears beyond the darkness, its light only tints the far background and may add a faint rim on the guest and the chair tops; the flame always remains the key light on the table.",
+      "iluminacion": "Single warm key light from the small central flame (warm golden candle-like color, never orange): a tight pool of light on the wood, the present chair and the nearest chairs, falling off quickly into blue-black darkness on both sides, deeper on the left; faces lit from slightly below and in front, softened as if bounced off the warm wood of the table, never a harsh horror under-light; white and cream fabrics in the flame light stay clean ivory-white, never orange. A very faint cool blue ambient from the surrounding darkness shapes the shadow side and leaves a thin cool edge on heads, shoulders and chair tops, so dark silhouettes never merge with the black; a faint pale glow from the door seam in the far background; no other visible light source, no sky, no ceiling. When an era's world appears beyond the darkness, its light only tints the far background and may add a faint rim on the guest and the chair tops; the flame always remains the key light on the table.",
       "funcion_dramatica": "Escenario permanente de los 190 episodios: la conversación misma. La mesa es una línea del tiempo (pasado a la izquierda, futuro a la derecha); la llama es el presente y la pregunta; la puerta es la llegada de lo nuevo; el lado vacío de la mesa es el sitio del espectador, que se sienta frente a cada invitado. Nunca cambia (R1-R4): lo que cambia es el estado de sillas y objetos (continuidad) y el mundo que aparece más allá de la oscuridad (R11).",
       "tipo": "base",
       "usos": ["mesa"],
@@ -333,7 +333,7 @@
         "tall many-paned windows",
         "smoking brick chimneys seen through the windows"
       ],
-      "iluminacion": "Grey diffuse daylight from tall windows, hazy with cotton dust and steam; cold, flat, relentless.",
+      "iluminacion": "Grey diffuse daylight from tall windows falling in soft shafts through haze of cotton dust and steam, deep shadow between the rows of looms; cold and relentless.",
       "funcion_dramatica": "El estruendo de las fábricas: la riqueza de las máquinas y la pregunta de quién se la queda; el trabajo convertido en mercancía.",
       "tipo": "mundo",
       "usos": ["inserto", "entorno", "origen"],
@@ -394,7 +394,7 @@
       "id": "metropoli_red_digital",
       "nombre": "La metrópoli conectada",
       "nombre_en": "The Connected Metropolis",
-      "descripcion_visual": "A vast 21st-century metropolis at night seen from a high viewpoint: an endless grid of lit windows and streets to the horizon, glass towers, an elevated train as a moving ribbon of light, countless tiny glows of phone screens; fine luminous threads arc between buildings and districts like a symbolic network. Every screen and billboard shows only abstract light: no text, no logos.",
+      "descripcion_visual": "A vast 21st-century metropolis at night seen from a high viewpoint: an endless grid of lit windows and streets to the horizon, glass towers, an elevated train as a moving ribbon of light, countless tiny glows of phone screens; faint, fine threads of pale light arc between buildings and districts like a symbolic network, subtle as long-exposure traces, never neon or science-fiction glow. Every screen and billboard shows only abstract light: no text, no logos.",
       "elementos_fijos": [
         "endless grid of lit windows and streets to the horizon",
         "glass towers in the foreground",
@@ -409,7 +409,7 @@
       "entorno_mesa": "a night metropolis of endless lit windows, fine threads of light linking the towers",
       "aparece_en": ["T01E01 (inserto: redes digitales)", "T12 (Jonas, Sen, Byung-Chul Han; Turing en el cierre de la serie)"],
       "tentativo": false,
-      "notas": "Sin texto, logos ni marcas reconocibles en pantallas o anuncios. Los hilos de luz son el único elemento simbólico de un mundo de época (la imagen de la red, no un objeto): a confirmar por el director de arte.",
+      "notas": "Sin texto, logos ni marcas reconocibles en pantallas o anuncios. Los hilos de luz son el único elemento simbólico de un mundo de época (la imagen de la red, no un objeto): confirmado por el director de arte (2026-12-01) con la condición de que sean finos, tenues y del mismo color frío de la ciudad, nunca neón ni efecto de ciencia ficción.",
       "referencias_usuario": [],
       "referencias": []
     }

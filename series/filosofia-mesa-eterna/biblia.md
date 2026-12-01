@@ -76,10 +76,12 @@
 |---|---|---|---|
 
 ## 6. Estilo visual (resumen; detalle en estilo.json)
-- Estilo:
-- Paleta:
-- Luz:
-- Lenguaje de cámara de la serie:
+> BORRADOR del director de arte (2026-12-01), pendiente de aprobación del productor. Explicación completa y dos alternativas en `estilo.md`.
+
+- **Estilo:** «Claroscuro de la llama»: óleo digital cinematográfico de realismo pictórico, como fotogramas de un documental histórico de cine pintado. Rostros vivos y concretos, materiales históricos sobrios, pincelada fina (nítida en rostros, manos y objetos; suelta en fondos y oscuridad), grano de película sutil. La pintura unifica 190 episodios y todas las épocas, y se lee como reconstrucción, no como foto (R15). Nunca texto legible, logotipos ni marcas de agua; nunca personas que parezcan estatuas; nada de fantasía, aureolas ni brillos mágicos.
+- **Paleta:** base fija: negro azulado, sombras ámbar-tierra, roble casi negro y oro de la llama (nunca naranja). Pieles naturales en toda su gama, sin aclarar ni oscurecer (RD10). Blancos marfil y cremas pergamino siempre distinguibles. Los únicos colores saturados junto a la llama son los acentos de vestuario (turquesa, lapislázuli, cornalina, carmesí, cúrcuma, bermellón, jade). Cada mundo de época trae su paleta, atenuada por bruma y distancia y nunca más saturada que el invitado.
+- **Luz:** tres capas. **V1** — La llama es la luz principal y el punto más brillante sobre la mesa (dorada; los blancos que ilumina siguen blancos). **V2** — Relleno frío muy tenue desde la oscuridad y filo frío en cabezas, hombros, telas y respaldos: ninguna silueta se funde con el negro. **V3** — El mundo de la época (R11) conserva su luz propia sólo al fondo, más brumoso y con menos contraste que la mesa; entre la mesa y el mundo hay siempre un anillo de oscuridad. Rostros iluminados desde abajo por la llama, pero suavizados (nunca luz de terror). Insertos de época sin mesa: luz natural del lugar, preferiblemente rasante. Hojas de personaje: luz neutra que muestra los colores reales.
+- **Lenguaje de cámara de la serie:** cámara frontal desde el lado vacío de la mesa (el sitio del espectador), a la altura de los ojos de quien está sentado; la llama siempre entre la cámara y la silla presente. 16:9: pasado a la izquierda, futuro a la derecha (R3); entradas por la luz de la puerta (fondo derecha), salidas hacia la izquierda. 9:16: eje de profundidad a lo largo de la mesa hacia el futuro; lo esencial (llama, rostro, objeto) siempre en el tercio central del 16:9 para que la versión vertical no pierda nada; nada esencial en el 20 % inferior (subtítulos e interfaz). Un sujeto claro por imagen, silueta legible en miniatura, mucho espacio negativo. Lentes: 35-50 mm la mesa, 85 mm o más los primeros planos (llama desenfocada en primer término), 24 mm los mundos. Sin planos inclinados; contrapicado sólo para la grandeza de un mundo. Movimiento: lento y sereno (acercamientos suaves sobre imágenes fijas).
 
 ## 7. Glosario y nombres (ES → EN)
 | Español | English | Nota de pronunciación |

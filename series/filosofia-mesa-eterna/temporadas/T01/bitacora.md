@@ -151,3 +151,44 @@
   3. **Final de temporada (E16): «suenan varias puertas a la vez» choca con R4** (una única puerta). Propuesta: una sola rendija de luz visible y varios sonidos de puerta desde distintos puntos de la oscuridad. Necesita decisión.
   4. ¿Acepta la puerta al fondo a la derecha (lado del futuro) y la llama en un cuenco de piedra en vez de directamente sobre la madera?
   5. La sección 5 de la biblia (resumen de locaciones) está vacía; la rellena el Showrunner a partir de `locaciones.json` si aprueba esta propuesta.
+
+### [2026-12-01] director-arte → supervisor-continuidad, Showrunner (aprobación 1)
+- **Qué hice:** estilo visual de la serie (propuesta con un estilo principal y dos alternativas); revisión visual de las 16 fichas de personaje y las 17 locaciones; sección 6 de la biblia (borrador).
+- **Archivos que produje/modifiqué:**
+  - `series/filosofia-mesa-eterna/estilo.json` (completo: «Claroscuro de la llama (óleo cinematográfico)»; `referencias` vacía hasta generar el cuadro de estilo).
+  - `series/filosofia-mesa-eterna/estilo.md` (nuevo: explicación, reglas de luz, blancos, composición 16:9/9:16, sí/no, 3 referencias en palabras, alternativas A y B con `prompt_base` y `textura` listos para cambiar, lista de revisión de referencias).
+  - `series/filosofia-mesa-eterna/biblia.md` (sólo la sección 6; reglas de luz numeradas V1-V3). **No** añadí fila al historial: le corresponde al Showrunner.
+  - `series/filosofia-mesa-eterna/personajes.json` y `locaciones.json` (sólo redacción visual; ver ajustes).
+- **Decisiones tomadas y por qué:**
+  - **Óleo digital cinematográfico de claroscuro** frente a fotorrealismo: une las épocas, se lee como reconstrucción (R15), esconde mejor los defectos del generador en 190 episodios y la llama es su terreno natural. Máximo contraste con mínimos elementos: se lee en móvil.
+  - **Tres capas de luz (V1-V3):** llama = luz principal y punto más brillante de la mesa; relleno/filo frío muy tenue desde la oscuridad; el mundo de época sólo al fondo, más brumoso, separado por un **anillo de oscuridad**. Así el mundo cambia en cada episodio sin tocar la mesa (R4, R11) y la unidad se mantiene.
+  - **Blancos bajo la llama** (aviso del diseñador): balance de blancos neutro sobre la llama (el calor va en madera, piel y sombra, no en las telas), filo frío en el lado de sombra, material distinto por personaje (tabla en `estilo.md` §1), silueta y acento de color.
+  - `iluminacion` de `estilo.json` está escrita por condiciones (mesa / mundos / hojas de personaje) porque `generar_referencias.py` la añade a TODO prompt: cuadro de estilo, hojas de personaje (fondo neutro) y placas de mundos a pleno sol. Las hojas piden luz neutra para ver colores reales.
+  - El bloque de estilo que se antepone a cada prompt ocupa ~580 palabras; si el modelo lo diluye, se recorta `paleta` antes que `iluminacion`.
+- **Ajustes a fichas (sólo redacción visual; ningún `rasgo_inmutable` ni `elemento_fijo` tocado):**
+  - `ptahhotep.vestuario`: «Plain unpleated white linen kilt» → «Plain unpleated kilt of crisp, bleached bright-white linen with a fine visible weave».
+  - `enheduanna.vestuario`: «cream-white … fleecy tufts (kaunakes style, as on the alabaster Disk of Enheduanna)» → «warm cream (ivory) … matte, fleecy tufts (kaunakes style), each flounce casting a small shadow line» (se quita la mención al disco: empuja a pintar relieve; la fuente sigue en `personajes/enheduanna.md`).
+  - `hammurabi.descripcion_visual`: quitado «(iconography of the top relief of the Code of Hammurabi stele)», añadido «A living man of flesh and blood, not a carved relief». `vestuario`: el índigo «a rich saturated indigo that still reads clearly as blue (never black) in low light».
+  - `ipuur.descripcion_visual`: «Careworn face in the manner of late Middle Kingdom royal statues» → «Careworn, living face of flesh and blood» (rasgos intactos; fuente en su ficha .md).
+  - `zaratustra.vestuario`: «plain white wool» → «plain, matte, chalk-white wool with a soft thick weave».
+  - `uddalaka_aruni.vestuario`: off-white «with a faint natural greyish-beige cast, soft and matte».
+  - `maitreyi.vestuario`: «undyed warm cream cotton, soft and matte».
+  - `hesiodo.descripcion_visual`: quitado «(after the so-called Pseudo-Seneca bust type…)» → «Gaunt lined living face of flesh and blood». `vestuario`: capa de cabra «with the shaggy grey-brown hair outward…, its ragged edge catching the light» (para que el personaje todo pardo no se funda con la penumbra).
+  - `guan_zhong.vestuario`: «lustrous black silk with a soft sheen that catches the light» (seda negra sobre fondo negro).
+  - `pitagoras.descripcion_visual`: quitado «(after the Roman Capitoline bust type…)», añadido «A living man of flesh and blood, not a marble bust». `vestuario`: «spotless bright-white linen with soft, heavy folds».
+  - `mesa_eterna.iluminacion`: «very warm» → «warm golden … never orange»; rostros desde abajo «softened as if bounced off the warm wood…, never a harsh horror under-light»; blancos y cremas siguen marfil; relleno frío muy tenue y filo frío en cabezas, hombros y respaldos. Lo demás igual (incluida la regla del mundo de época).
+  - `fabrica_textil_industrial.iluminacion`: «cold, flat, relentless» → rayos suaves en la bruma y sombra profunda entre telares (la luz plana rompe el claroscuro).
+  - `metropoli_red_digital`: hilos de luz **aprobados** por mí con condición (finos, tenues, del color frío de la ciudad, nunca neón): ajustada la `descripcion_visual` y la nota del escenógrafo.
+  - Copia de seguridad previa de ambos JSON en el scratchpad de la sesión (no versionada).
+- **Validación:** `python3 herramientas/validar.py --serie filosofia-mesa-eterna --fase serie` → 0 errores · 34 advertencias (faltan imágenes de referencia, normal).
+- **Lo que el siguiente debe cuidar:**
+  - **Supervisor de continuidad:** contrastar la sección 6 (V1-V3) con R2, R3, R4, R9, R11 y R12; comprobar que mis ajustes de redacción no contradicen ningún `rasgo_inmutable`.
+  - **Ilustrador (fase 1b):** orden `--estilo` → revisión → `--personajes` → `--locaciones` (mesa_eterna primero). El cuadro de estilo no lleva personas ni mundo de época a propósito: sirve de referencia a todo y no debe contagiar un paisaje a las demás placas. Hacer la **prueba de blancos** (Ptahhotep y Pitágoras ante la llama) antes del primer storyboard. Lista de revisión en `estilo.md` §1.
+  - **Director de cámara (storyboard):** tercio central para lo esencial, 20 % inferior libre, `foco_vertical` según `estilo.md`.
+  - **Director de arte (yo, fase 1b):** revisar con Read cuadro de estilo, hojas y placas en cuanto existan.
+- **Dudas abiertas para el Showrunner/productor:**
+  1. Elegir estilo: principal «Claroscuro de la llama» (recomendado), A «Fotorrealismo de cine histórico» o B «Novela gráfica de tinta y gouache». Cambiar es sustituir `prompt_base` y `textura` (texto listo en `estilo.md`).
+  2. ¿Acepta que el mundo de época quede siempre separado de la mesa por un anillo de oscuridad y más brumoso que ella? Limita algo la «luz más brillante de la temporada» de Mileto (E14), que brillará al fondo, no sobre la mesa.
+  3. ¿Acepta el relleno frío muy tenue en la mesa? Matiza «no other light source» de R4/mesa_eterna: no es una fuente visible, sólo la manera de pintar la sombra.
+  4. ¿Referencias visuales propias del productor (cuadros, películas, capturas) para afinar el estilo? Irían en `referencias_usuario` o en `referencias/estilo/`.
+  5. Showrunner: añadir al historial de la biblia la fila de la sección 6.

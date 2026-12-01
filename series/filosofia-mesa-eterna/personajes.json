@@ -8,7 +8,7 @@
       "tentativo": false,
       "edad": "anciano, unos 80 años visibles (el epílogo de las Máximas le atribuye 110, edad ideal egipcia, no dato biográfico)",
       "descripcion_visual": "Very old Egyptian man of the Old Kingdom (Fifth Dynasty, c. 2400 BC), around 80, tall but thin and slightly stooped, dignified and unhurried. Long lean limbs, sinewy forearms with visible veins, bony shoulders and collarbones. Deep warm brown, sun-weathered skin. Long narrow face deeply lined with wrinkles, hollow cheeks, high cheekbones, long straight nose, thin lips set in a faint patient smile, large calm dark-brown eyes under heavy wrinkled lids, a thin line of green malachite eye paint beneath each eye. Completely clean-shaven, no beard or moustache. Wears a short close-fitting black wig of small tiered curls that frames the face and ends just below the ears. Hands long and slender, usually resting calmly.",
-      "vestuario": "Plain unpleated white linen kilt wrapped high above the waist and reaching mid-calf, closed with a visible knot at the front; a thin plain white linen shawl draped over the left shoulder, right shoulder and arm bare; a broad usekh collar of several rows of small turquoise-green and blue faience beads, his only jewelry; barefoot. Props: a long plain wooden official's staff, taller than him, held in the left hand; on arrival (T01E01 and the start of T01E02) a closed papyrus roll in the right hand, tied with linen cord and sealed with a lump of grey Nile-mud clay bearing an illegible seal impression. Never: crown, nemes headcloth, uraeus, false beard, heavy gold, leopard skin, or New Kingdom pleated robes.",
+      "vestuario": "Plain unpleated kilt of crisp, bleached bright-white linen with a fine visible weave, wrapped high above the waist and reaching mid-calf, closed with a visible knot at the front; a thin plain white linen shawl draped over the left shoulder, right shoulder and arm bare; a broad usekh collar of several rows of small turquoise-green and blue faience beads, his only jewelry; barefoot. Props: a long plain wooden official's staff, taller than him, held in the left hand; on arrival (T01E01 and the start of T01E02) a closed papyrus roll in the right hand, tied with linen cord and sealed with a lump of grey Nile-mud clay bearing an illegible seal impression. Never: crown, nemes headcloth, uraeus, false beard, heavy gold, leopard skin, or New Kingdom pleated robes.",
       "rasgos_inmutables": [
         "very old, thin, clean-shaven face with deep wrinkles and hollow cheeks",
         "short close-fitting black wig of small tiered curls ending just below the ears",
@@ -37,7 +37,7 @@
       "tentativo": true,
       "edad": "unos 40 años",
       "descripcion_visual": "Akkadian woman of the 23rd century BC, around 40, high priestess of the moon god at Ur, slender, medium height, very upright and regal. Olive-tan skin. Oval face, strong straight nose, full lips, large almond-shaped dark eyes under thick dark brows, steady commanding gaze. Long thick black hair gathered into a single heavy plait that hangs down her back below the shoulder blades.",
-      "vestuario": "Ankle-length cream-white wool robe made of horizontal tiered flounces of long fleecy tufts (kaunakes style, as on the alabaster Disk of Enheduanna), wrapped around the body and over the left shoulder, right arm bare; a round cap with a thick rolled brim, the brim bound with a deep lapis-blue band; necklace of alternating lapis lazuli and carnelian beads; barefoot. Prop on arrival: a cut reed stylus with a wedge-shaped tip held in the right hand.",
+      "vestuario": "Ankle-length warm cream (ivory) wool robe made of horizontal tiered flounces of long, matte, fleecy tufts (kaunakes style), each flounce casting a small shadow line, wrapped around the body and over the left shoulder, right arm bare; a round cap with a thick rolled brim, the brim bound with a deep lapis-blue band; necklace of alternating lapis lazuli and carnelian beads; barefoot. Prop on arrival: a cut reed stylus with a wedge-shaped tip held in the right hand.",
       "rasgos_inmutables": [
         "round cap with a thick rolled brim bound with a lapis-blue band",
         "ankle-length cream tiered fleecy-flounced wool robe over the left shoulder, right arm bare",
@@ -63,8 +63,8 @@
       "rol": "invitado n.º 3 (T01E03, tentativo)",
       "tentativo": true,
       "edad": "unos 60 años",
-      "descripcion_visual": "Babylonian king of the 18th century BC, around 60, tall, broad-chested and powerful, slightly heavy with age, stern and immovable. Olive-brown skin. Broad face, heavy brows, large straight nose, deep-set dark eyes, firm closed mouth. Very long rectangular black beard streaked with grey, arranged in neat horizontal rows of tight ringlets and reaching mid-chest; moustache in rows of curls; hair gathered in a low knot at the nape beneath the cap (iconography of the top relief of the Code of Hammurabi stele).",
-      "vestuario": "Ankle-length robe of dark indigo-blue wool wrapped spirally around the body with a fringed border, passing over the left shoulder, right shoulder and arm bare; a tall domed royal cap with a thick wide rolled brim, in dark brown felt; one heavy plain gold bracelet on the right wrist; plain leather sandals. Prop on arrival: a polished black stone weight carved in the shape of a sleeping duck with its head turned back onto its body, held in the right hand.",
+      "descripcion_visual": "Babylonian king of the 18th century BC, around 60, tall, broad-chested and powerful, slightly heavy with age, stern and immovable. Olive-brown skin. Broad face, heavy brows, large straight nose, deep-set dark eyes, firm closed mouth. Very long rectangular black beard streaked with grey, arranged in neat horizontal rows of tight ringlets and reaching mid-chest; moustache in rows of curls; hair gathered in a low knot at the nape beneath the cap. A living man of flesh and blood, not a carved relief.",
+      "vestuario": "Ankle-length robe of dark indigo-blue wool, a rich saturated indigo that still reads clearly as blue (never black) in low light, wrapped spirally around the body with a fringed border, passing over the left shoulder, right shoulder and arm bare; a tall domed royal cap with a thick wide rolled brim, in dark brown felt; one heavy plain gold bracelet on the right wrist; plain leather sandals. Prop on arrival: a polished black stone weight carved in the shape of a sleeping duck with its head turned back onto its body, held in the right hand.",
       "rasgos_inmutables": [
         "very long rectangular black-and-grey beard in horizontal rows of ringlets",
         "tall domed dark-brown royal cap with a thick rolled brim",
@@ -91,7 +91,7 @@
       "rol": "invitado n.º 4 (T01E04, tentativo)",
       "tentativo": true,
       "edad": "unos 55 años",
-      "descripcion_visual": "Middle Kingdom Egyptian sage around 55, stocky and heavy-set, broad shoulders, slight paunch, weary posture. Warm brown skin. Careworn face in the manner of late Middle Kingdom royal statues: heavy-lidded deep-set eyes with pronounced bags beneath, deep furrows across the forehead and from nose to mouth, downturned mouth, large prominent ears. Clean-shaven. Shoulder-length straight black wig tucked behind the ears so that the ears stand out in front of it.",
+      "descripcion_visual": "Middle Kingdom Egyptian sage around 55, stocky and heavy-set, broad shoulders, slight paunch, weary posture. Warm brown skin. Careworn, living face of flesh and blood: heavy-lidded deep-set eyes with pronounced bags beneath, deep furrows across the forehead and from nose to mouth, downturned mouth, large prominent ears. Clean-shaven. Shoulder-length straight black wig tucked behind the ears so that the ears stand out in front of it.",
       "vestuario": "Ankle-length high-waisted kilt of coarse unbleached sand-beige linen tied just under the chest; a matching sand-beige linen cloak wrapped over both shoulders; a single strand of orange carnelian beads at the throat; plain woven papyrus-fiber sandals. Prop on arrival: a cracked unglazed reddish clay grain jar held against his chest with both arms.",
       "rasgos_inmutables": [
         "careworn face: heavy-lidded eyes with bags beneath, deep furrows, downturned mouth",
@@ -148,7 +148,7 @@
       "tentativo": true,
       "edad": "unos 50 años",
       "descripcion_visual": "Ancient Iranian priest-poet from a pastoral society of the eastern Iranian lands (date very uncertain), around 50, tall, lean and strong, long-limbed. Light olive skin weathered by wind and sun. Long narrow face, high forehead, aquiline nose, deep-set intense dark eyes under thick brows. Long dark-brown hair streaked with grey falling past the shoulders, long full untrimmed dark-brown beard streaked with grey reaching the chest. Bareheaded.",
-      "vestuario": "Long-sleeved knee-length tunic of plain white wool, belted at the waist with a thin white wool cord tied in front; loose white wool trousers tucked into soft brown leather boots; an undyed oatmeal-brown felted wool cloak over the shoulders. No headwear, no jewelry, no halo, no Sasanian crown or Persian court dress. Prop on arrival: a bundle of thin straight tamarisk twigs bound together (barsom), held upright in the left hand.",
+      "vestuario": "Long-sleeved knee-length tunic of plain, matte, chalk-white wool with a soft thick weave, belted at the waist with a thin white wool cord tied in front; loose white wool trousers tucked into soft brown leather boots; an undyed oatmeal-brown felted wool cloak over the shoulders. No headwear, no jewelry, no halo, no Sasanian crown or Persian court dress. Prop on arrival: a bundle of thin straight tamarisk twigs bound together (barsom), held upright in the left hand.",
       "rasgos_inmutables": [
         "long dark-brown hair and long untrimmed dark-brown beard, both streaked with grey",
         "white long-sleeved knee-length wool tunic belted with a thin white cord, over white trousers",
@@ -176,7 +176,7 @@
       "tentativo": true,
       "edad": "unos 65 años",
       "descripcion_visual": "Late Vedic Indian brahmin teacher, around 65, thin and wiry, bony shoulders, upright and composed. Deep brown skin. Long narrow face, prominent cheekbones, long thin nose, deep-set dark eyes both kind and piercing. Long white hair coiled in a topknot on the crown of the head; long thin flowing white beard reaching mid-chest.",
-      "vestuario": "Unstitched garments only: a plain off-white undyed cotton lower cloth wrapped to the ankles and an off-white cotton upper cloth over the left shoulder; a black-and-tawny blackbuck antelope skin draped over the left shoulder and down the back; a thin white cotton sacred thread running diagonally across the chest from the left shoulder; barefoot. Prop on arrival: a round unglazed red-brown clay bowl filled with clear water, held in both hands.",
+      "vestuario": "Unstitched garments only: a plain undyed off-white cotton lower cloth with a faint natural greyish-beige cast, soft and matte, wrapped to the ankles, and a matching off-white cotton upper cloth over the left shoulder; a black-and-tawny blackbuck antelope skin draped over the left shoulder and down the back; a thin white cotton sacred thread running diagonally across the chest from the left shoulder; barefoot. Prop on arrival: a round unglazed red-brown clay bowl filled with clear water, held in both hands.",
       "rasgos_inmutables": [
         "long thin white beard and white hair in a topknot on the crown",
         "black-and-tawny antelope skin over the left shoulder and back",
@@ -260,7 +260,7 @@
       "tentativo": true,
       "edad": "unos 30 años",
       "descripcion_visual": "Late Vedic Indian woman, around 30, petite, soft-featured, serene and very still, head slightly tilted forward as if listening. Warm medium-brown skin. Round face, large wide-set dark eyes, gently arched brows, small full mouth. Long black hair parted in the middle and gathered loosely at the nape.",
-      "vestuario": "Unstitched garments: an ankle-length undyed cream cotton lower cloth and a cream cotton upper cloth draped over the back of the head and both shoulders like a light veil, both with a narrow indigo-blue border; bare wrists, bare neck, no jewelry worn; barefoot. Prop on arrival: a single heavy plain gold bracelet held in her open palm, never worn.",
+      "vestuario": "Unstitched garments: an ankle-length undyed warm cream cotton lower cloth, soft and matte, and a matching cream cotton upper cloth draped over the back of the head and both shoulders like a light veil, both with a narrow indigo-blue border; bare wrists, bare neck, no jewelry worn; barefoot. Prop on arrival: a single heavy plain gold bracelet held in her open palm, never worn.",
       "rasgos_inmutables": [
         "cream cotton upper cloth draped over the back of her head and shoulders, with a narrow indigo-blue border",
         "long black hair parted in the middle",
@@ -286,8 +286,8 @@
       "rol": "invitado n.º 11 (T01E11, tentativo)",
       "tentativo": true,
       "edad": "unos 50 años",
-      "descripcion_visual": "Archaic Greek farmer-poet from Boeotia, around 50, lean and sinewy, slightly hunched shoulders, big rough hands of a field worker. Deeply sun-tanned, weather-beaten olive skin. Gaunt lined face (after the so-called Pseudo-Seneca bust type often identified with Hesiod): sunken cheeks, furrowed brow, small sharp eyes, lips slightly parted. Unkempt shaggy dark-brown hair flecked with grey, thin straggly grey-flecked beard.",
-      "vestuario": "Short knee-length tunic of coarse undyed brown wool, belted with a leather thong; a rough cape of stitched goatskins with the hair outward over the shoulders; simple ox-hide sandals. Props: a plain laurel-wood staff in the left hand; on arrival, an iron sickle tucked into his belt.",
+      "descripcion_visual": "Archaic Greek farmer-poet from Boeotia, around 50, lean and sinewy, slightly hunched shoulders, big rough hands of a field worker. Deeply sun-tanned, weather-beaten olive skin. Gaunt lined living face of flesh and blood: sunken cheeks, furrowed brow, small sharp eyes, lips slightly parted. Unkempt shaggy dark-brown hair flecked with grey, thin straggly grey-flecked beard.",
+      "vestuario": "Short knee-length tunic of coarse undyed brown wool, belted with a leather thong; a rough cape of stitched goatskins with the shaggy grey-brown hair outward over the shoulders, its ragged edge catching the light; simple ox-hide sandals. Props: a plain laurel-wood staff in the left hand; on arrival, an iron sickle tucked into his belt.",
       "rasgos_inmutables": [
         "gaunt weather-beaten face with straggly grey-flecked beard and unkempt shaggy hair",
         "short coarse brown wool tunic belted with a leather thong",
@@ -314,7 +314,7 @@
       "tentativo": true,
       "edad": "unos 60 años",
       "descripcion_visual": "Chinese statesman of the Spring and Autumn period (7th century BC), chief minister of the state of Qi, around 60, medium height, solid, composed and shrewd. Light-to-medium warm skin. Broad oval face, high cheekbones, calm narrow calculating eyes, deep laugh lines, a thin drooping black-and-grey moustache and a long thin goatee. Black hair streaked with grey gathered in a topknot on the crown.",
-      "vestuario": "Long Zhou-style robe with a crossed collar closing right over left, very wide sleeves, of black silk with broad vermilion-red borders at the collar, cuffs and hem; a wide black sash at the waist with a long pendant of pale green jade pieces hanging at the front; a small black lacquered cap over the topknot pierced by a long hairpin; black cloth shoes. Never: Qing queue, mandarin square, Ming or Qing court dress, purple. Prop on arrival: a small hemp sack of coarse grey salt and a small rough lump of dark iron.",
+      "vestuario": "Long Zhou-style robe with a crossed collar closing right over left, very wide sleeves, of lustrous black silk with a soft sheen that catches the light, with broad vermilion-red borders at the collar, cuffs and hem; a wide black sash at the waist with a long pendant of pale green jade pieces hanging at the front; a small black lacquered cap over the topknot pierced by a long hairpin; black cloth shoes. Never: Qing queue, mandarin square, Ming or Qing court dress, purple. Prop on arrival: a small hemp sack of coarse grey salt and a small rough lump of dark iron.",
       "rasgos_inmutables": [
         "small black lacquered cap over a topknot, pierced by a long hairpin",
         "thin drooping moustache and long thin goatee, black streaked with grey",
@@ -421,8 +421,8 @@
       "rol": "invitado n.º 16 (T01E16, tentativo) — cierre de temporada",
       "tentativo": true,
       "edad": "unos 60 años",
-      "descripcion_visual": "Greek sage born in Samos who founded a community in Croton (6th century BC), around 60, tall and gaunt, very upright, solemn and still, hieratic. Olive skin. Long narrow face, deep-set grave eyes, long straight nose. Long flowing grey-white beard; hair hidden under a white cloth headwrap (after the Roman Capitoline bust type of Pythagoras).",
-      "vestuario": "All in spotless white linen, following the Pythagorean tradition: ankle-length white linen chiton and a white linen himation wrapped fully around the body, covering both shoulders; a white cloth headwrap wound around the head; barefoot. Prop on arrival: a monochord, a long narrow wooden sound box with a single taut string over a movable bridge.",
+      "descripcion_visual": "Greek sage born in Samos who founded a community in Croton (6th century BC), around 60, tall and gaunt, very upright, solemn and still, hieratic. Olive skin. Long narrow face, deep-set grave eyes, long straight nose. Long flowing grey-white beard; hair hidden under a white cloth headwrap. A living man of flesh and blood, not a marble bust.",
+      "vestuario": "All in spotless bright-white linen with soft, heavy folds, following the Pythagorean tradition: ankle-length white linen chiton and a white linen himation wrapped fully around the body, covering both shoulders; a white cloth headwrap wound around the head; barefoot. Prop on arrival: a monochord, a long narrow wooden sound box with a single taut string over a movable bridge.",
       "rasgos_inmutables": [
         "white cloth headwrap wound around the head",
         "long flowing grey-white beard",

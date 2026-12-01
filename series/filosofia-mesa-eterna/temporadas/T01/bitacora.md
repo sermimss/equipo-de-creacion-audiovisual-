@@ -69,3 +69,33 @@
 5. Títulos oficiales de E02-E16, título de la temporada 1 y título en inglés del piloto («The Dinner That Never Ended», propuesta).
 6. ¿Frase de cierre recurrente para los episodios no piloto (propuesta: «…y la pregunta sigue sobre la mesa»)? ¿Fechas como «a. C./d. C.» o «antes de nuestra era»?
 7. Revisión general del mapa (selección de 190, equilibrio entre épocas: 123 hasta 1720, 67 después; 25 mujeres).
+
+### [2026-12-01] disenador-personajes → director-arte, escenografo
+- **Qué hice:** fichas visuales completas de los 16 invitados de T01 en `personajes.json` (Ptahhotep definitiva, `"tentativo": false`; las otras 15 con `"tentativo": true` hasta que el productor confirme la lista) y fichas narrativas en `personajes/` (Ptahhotep completa; las demás, breves).
+- **Archivos que produje/modifiqué:**
+  - `series/filosofia-mesa-eterna/personajes.json` (16 entradas).
+  - `series/filosofia-mesa-eterna/personajes/{ptahhotep,enheduanna,hammurabi,ipuur,amenemope,zaratustra,uddalaka_aruni,yajnavalkya,gargi,maitreyi,hesiodo,guan_zhong,solon,tales,anaximandro,pitagoras}.md`.
+- **Decisiones tomadas y por qué:**
+  - **Campos extra** en cada personaje: `tentativo` (bool) y `objeto_legado` (`es`, `descripcion_visual` en inglés, `se_deja_en`), para R13. No cambian ningún campo del esquema; `validar.py` y `generar_referencias.py` no los leen. Si el Showrunner prefiere no ampliar el contrato, se pueden mover a `continuidad.md` → Objetos clave.
+  - **El objeto legado no es rasgo inmutable.** Lo llevan en la mano sólo a la llegada (descrito en `vestuario` como "prop on arrival"); después queda sobre la mesa. Así los ecos (R9) no tienen que llevarlo y el supervisor no lo exige en cada plano.
+  - **Ptahhotep (R15, sin retrato real):** diseño basado en las mastabas de funcionarios de la V dinastía en Saqqara. Anciano delgado, afeitado, peluca corta negra de rizos escalonados, línea de malaquita verde bajo los ojos (cosmética propia del Reino Antiguo), collar *usej* de fayenza turquesa, faldellín de lino blanco hasta media pierna atado alto con nudo y chal sobre el hombro izquierdo, descalzo, bastón largo. El rollo de papiro va atado y sellado con barro (los papiros de Abusir son del reinado de Djedkare Isesi). Excluidos: corona, *nemes*, *uraeus*, oro, piel de leopardo y plisado del Reino Nuevo.
+  - **Iconografía histórica respetada** donde existe: Enheduanna (disco de Ur: volantes, gorro de ala enrollada, trenza), Hammurabi (relieve de la estela: gorro de ala gruesa, barba rectangular en hileras, hombro descubierto), Hesíodo (tipo "Pseudo-Séneca"), Pitágoras (busto capitolino con turbante; blanco de la tradición pitagórica). Zaratustra: se conserva el blanco y la barba de la imagen popular, pero sin aureola ni atributos sasánidas (esa imagen es moderna); el vestuario es pastoril iranio.
+  - **Distinción entre personajes que pueden coincidir como ecos** (silueta + color de acento único por grupo):
+    - Egipcios: Ptahhotep (viejo, delgado, peluca corta de rizos, blanco + turquesa) / Ipuur (fornido, orejas grandes, peluca lisa larga, beige crudo + cornalina) / Amenemope (rapado, plisado transparente, fajín rojo, paleta de escriba).
+    - Mesopotámicos: Enheduanna (crema + lapislázuli, mujer, trenza) / Hammurabi (índigo oscuro, gorro marrón alto, barba en hileras).
+    - Indios: Uddalaka (barba y moño blancos, piel de antílope) / Yajnavalkya (robusto, barba negra, amarillo cúrcuma + oro) / Gargi (alta, trenza al hombro, rojo óxido, sin joyas) / Maitreyi (menuda, crema con borde índigo sobre la cabeza, sin joyas).
+    - Griegos: Hesíodo (túnica corta parda + piel de cabra, rústico) / Solón (carmesí con meandro, pelo largo con cinta) / Tales (verde oliva, calvo canoso) / Anaximandro (azul pizarra, barba negra cuadrada) / Pitágoras (blanco total + turbante).
+    - Fuera de grupo: Zaratustra (túnica, pantalones y botas, capa avena, sin cubrir la cabeza) y Guan Zhong (túnica cruzada negra con bermellón, gorro lacado, jade).
+    - Los tres vestidos de blanco (Ptahhotep, Zaratustra, Pitágoras) se separan por cabeza y silueta: peluca negra sin barba / pelo suelto castaño con pantalones / turbante con barba blanca y drapeado.
+  - Voces imitadas: sólo inflexión; `voice_settings_imitacion` en un rango moderado (stability 0.35-0.6, style 0.3-0.5) sobre la base del narrador (0.45/0.25).
+  - Ejemplos de "forma de hablar" en las fichas: son **paráfrasis de registro**, no citas. Nadie debe ponerlos entre rayas sin verificar la fuente (RD2-RD4).
+- **Lo que el siguiente debe cuidar:**
+  - **Director de arte:** `estilo.json` está vacío. Compruebe que las paletas de personaje (blancos, turquesa, índigo, carmesí, cúrcuma, rojo óxido, verde oliva, azul pizarra) funcionan con la luz cálida de la llama. Hay riesgo de que la luz de la llama vuelva iguales a todos los blancos y cremas: separarlos por silueta.
+  - **Escenógrafo:** los 16 objetos legados (descripción en inglés en `objeto_legado.descripcion_visual`) deben caber delante de las sillas y leerse a contraluz. Objetos con "estado" que debe congelarse: el agua del cuenco de Uddalaka (mismo nivel), la rama de olivo de Tales (siempre fresca). Ninguno lleva texto legible (la piedra *horos* de Solón y la pesa de Hammurabi, lisas; el sello de Ptahhotep, ilegible).
+  - **Supervisor de continuidad:** los `rasgos_inmutables` rigen también para los ecos. Ptahhotep tiene el papiro en la mano sólo en E01 y al principio de E02.
+- **Dudas abiertas para el Showrunner/productor:**
+  1. Ptahhotep: ¿peluca corta de rizos (nuestra propuesta, iconografía de Saqqara) o cabeza afeitada? ¿Acepta el bastón largo y la línea de malaquita verde?
+  2. Zaratustra: ¿acepta quitar la aureola y la iconografía sasánida popular y conservar sólo el blanco y la barba?
+  3. Rigor de objetos: el hierro de Guan Zhong es posible pero raro en el siglo VII a. C. en China; propongo como alternativa una medida de bronce para el grano. Para Yajnavalkya propongo "piezas de oro atadas al cuerno" en vez de "lámina", por fidelidad a BU 3.1.
+  4. ¿Acepta los campos extra `tentativo` y `objeto_legado` en `personajes.json`?
+  5. Lista de invitados: las 15 fichas tentativas se ajustarán cuando el productor confirme o sustituya nombres.

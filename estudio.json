@@ -1,0 +1,49 @@
+{
+  "serie_activa": null,
+  "imagen": {
+    "proveedor": "gemini",
+    "modelo": "gemini-3-pro-image-preview",
+    "modelo_economico": "gemini-2.5-flash-image",
+    "usar_economico": false,
+    "tamano": "2K",
+    "vertical": "regenerar",
+    "max_referencias": 10,
+    "usar_plano_anterior": true,
+    "calidad_jpg": 92,
+    "reintentos": 4
+  },
+  "voz": {
+    "proveedor": "elevenlabs",
+    "modelo": "eleven_multilingual_v2",
+    "formato": "mp3_44100_128",
+    "pausa_entre_planos": 0.35,
+    "pausa_cambio_escena": 0.9,
+    "usar_contexto_vecino": true,
+    "reintentos": 4
+  },
+  "video": {
+    "fps": 24,
+    "horizontal": [1920, 1080],
+    "vertical": [1080, 1920]
+  },
+  "subtitulos": {
+    "max_caracteres_16x9": 42,
+    "max_caracteres_9x16": 26,
+    "max_lineas": 2,
+    "retencion_extra_seg": 0.25
+  },
+  "idiomas": {
+    "principal": "es",
+    "secundarios": ["en"],
+    "palabras_por_segundo": {"es": 2.5, "en": 2.6}
+  },
+  "episodio": {
+    "duracion_min_seg": 360,
+    "duracion_max_seg": 480,
+    "segundos_por_plano_min": 2.5,
+    "segundos_por_plano_max": 8.0
+  },
+  "entrega": {
+    "ruta_local_repo": null
+  }
+}

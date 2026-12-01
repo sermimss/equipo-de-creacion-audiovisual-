@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# Archivos temporales de revisión (se regeneran)
+series/*/temporadas/*/episodios/*/revision/hojas_contacto/
+# Pista completa de narración (se regenera con exportar_davinci.py; pesa mucho)
+series/*/temporadas/*/episodios/*/entrega/*.wav

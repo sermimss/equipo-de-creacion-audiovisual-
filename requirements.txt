@@ -1,0 +1,3 @@
+requests>=2.31
+Pillow>=10.0
+mutagen>=1.47   # opcional: mide la duración de los mp3 (si no, usa ffprobe)

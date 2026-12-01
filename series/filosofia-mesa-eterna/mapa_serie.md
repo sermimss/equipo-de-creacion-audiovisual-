@@ -36,7 +36,7 @@
 - **Pregunta eje:** ¿Qué hace justo un orden —y quién se queda con la riqueza que produce? (maat, ley, deuda, templo y palacio)
 - **Entorno de la mesa:** ríos, campos de cereal, palacios y templos; luz de lámparas de aceite.
 1. #1 Ptahhotep (atrib.) — Egipto, V dinastía — escuchar; la codicia, "enfermedad sin cura". **Piloto.**
-2. #2 Enheduanna ♀ — Acad/Ur, s. XXIII a. C. — la primera autora con nombre; poder, templo y exilio.
+2. #2 Enheduanna ♀ — Acad/Ur, s. XXIII a. C. — la primera que se nombra a sí misma como autora en su obra; poder, templo y exilio.
 3. #3 Hammurabi — Babilonia, s. XVIII a. C. — ley, intereses, salarios, deudas; "que el fuerte no oprima al débil".
 4. #4 Ipuur (atrib.) — Egipto, Reino Medio (datación discutida) — el mundo al revés: los pobres ricos, los ricos pobres.
 5. #5 Amenemope — Egipto, Reino Nuevo tardío — linderos y propiedad; "las riquezas tienen alas".

@@ -192,3 +192,26 @@
   3. ¿Acepta el relleno frío muy tenue en la mesa? Matiza «no other light source» de R4/mesa_eterna: no es una fuente visible, sólo la manera de pintar la sombra.
   4. ¿Referencias visuales propias del productor (cuadros, películas, capturas) para afinar el estilo? Irían en `referencias_usuario` o en `referencias/estilo/`.
   5. Showrunner: añadir al historial de la biblia la fila de la sección 6.
+
+### [2026-12-01] supervisor-continuidad → Showrunner (Aprobación 1)
+- **Qué hice:** revisión cruzada de serie y temporada (concepto del productor y piloto ↔ biblia ↔ mapa ↔ temporada ↔ personajes ↔ locaciones ↔ estilo ↔ bitácora); comprobación de rigor histórico de los 16 invitados y sus objetos legados; recuento del mapa; inicialización de `continuidad.md`.
+- **Archivos que produje/modifiqué:**
+  - `series/filosofia-mesa-eterna/temporadas/T01/revision_continuidad.md` (nuevo: ❌/⚠/✅ y 12 DECISIONES PARA EL PRODUCTOR).
+  - `series/filosofia-mesa-eterna/continuidad.md` («Estado actual» antes del piloto: mesa, llama, sillas, bodegón, objetos, variantes de mundo, convenciones pendientes, hilos abiertos).
+  - `series/filosofia-mesa-eterna/temporadas/T01/temporada.md` (sólo correcciones menores: «del que se burlaban» en E13; «cuenco» en vez de «vaso» en E06/E07; objeto legado de E08 igualado a `personajes.json`: «piezas de oro atadas»).
+- **Validación:** `python3 herramientas/validar.py --serie filosofia-mesa-eterna --fase serie` → 0 errores · 34 advertencias (faltan imágenes de referencia, normal).
+- **Errores que bloquean (❌), detalle en la revisión:**
+  1. E16: plano final con ecos de los 16 invitados → R9 (máx. 3). Propuesta: 16 sillas usadas + 16 objetos, sin ecos.
+  2. E16: «varias puertas a la vez» → R4 (una única puerta) y R8. Propuesta: una puerta, un sonido, tres ambientes de época detrás (Decisión 6).
+  3. E02: «primera autora conocida por su nombre / nadie había firmado antes» en el mismo episodio en que Ptahhotep (anterior) deja sus Máximas → contradicción interna + RD5/RD7. Reformular.
+  4. E02, gancho final: la pesa-pato «sobre la mesa» antes de que llegue Hammurabi → R13/R12. Pasarla a la mano de Hammurabi en la luz de la puerta o a un inserto sin mesa.
+- **Lo que el siguiente debe cuidar:**
+  - **Showrunner:** corregir ❌1-❌4 en `temporada.md`/`temporada.json`/`mapa_serie.md`/`personajes/pitagoras.md`; proponer cambio de redacción de R9 («a contraluz» → «perfilados por un filo lateral de la llama»); rellenar la columna de objetos legados de la biblia §4 y ampliar el glosario §7 (lista en ⚠6); confirmar las convenciones pendientes de `continuidad.md` (la llama nunca se ve desplazarse; Ptahhotep y Enheduanna nunca coinciden en pantalla).
+  - **Escenógrafo (antes del storyboard de E01):** fijar el diseño de la silla n.º 1 (Ptahhotep); hoy no está definido en ningún archivo (sugerencia en `continuidad.md`). Cada silla nueva se registra en `continuidad.md` al cerrar su episodio.
+  - **Guionista (E01):** línea de atribución RD5 de las Máximas; el narrador no dice «190 sillas»; las siluetas del bodegón tienen que reconocerse.
+  - **Planeador (T02+):** variantes necesarias para Aspasia (Mileto reconstruida), Anaxágoras (sin el Partenón terminado), Turing (su época, no la metrópoli del siglo XXI), Owen/Ricardo y Hayek/Friedman.
+- **Dudas abiertas para el Showrunner/productor:** consolidadas (sin duplicados) en las 12 DECISIONES PARA EL PRODUCTOR al final de `temporadas/T01/revision_continuidad.md`. Recogen las dudas del planeador (1-7), del diseñador (1-5), del escenógrafo (1-4; la 5 ya la resolvió el Showrunner) y del director de arte (1-4; la 5 ya está resuelta), más la duración del piloto.
+
+### [2026-12-01] Showrunner → productor (Aprobación 1)
+- Corregidos los 4 ❌ del supervisor: E16 con una sola puerta y sin ecos (R4/R9); E02 reformula a Enheduanna como la primera que se nombra autora en su obra (RD5); la pesa-pato del gancho de E02 aparece en la mano, a contraluz de la puerta (R13).
+- Pendiente del productor: lista de DECISIONES en revision_continuidad.md.

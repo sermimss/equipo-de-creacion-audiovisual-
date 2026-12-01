@@ -8,7 +8,7 @@
 - **Miedo:** que el saber caiga en manos de los no iniciados.
 - **Contradicción:** comunidad de bienes y secreto. Lo compartían todo entre ellos y nada con los de fuera.
 - **Forma de hablar (registro, no citas):** máximas breves, enigmáticas (los *akousmata*). P. ej.: La tradición atribuye a los pitagóricos la idea de que entre amigos todo es común (decir "según la tradición").
-- **Relaciones / ecos:** gran plano final de temporada con los ecos de los 16 invitados. Ecos más ligados: Tales y Anaximandro (Jonia), Zaratustra (sólo como leyenda tardía).
+- **Relaciones / ecos:** gran plano final de temporada con las 16 sillas usadas y los 16 objetos legados (sin ecos, R9). Ecos más ligados: Tales y Anaximandro (Jonia), Zaratustra (sólo como leyenda tardía).
 - **Arco:** cierre de T01: el orden matemático del cosmos y la comunidad de bienes como respuesta a la pregunta de la temporada.
 - **Distinción visual:** blanco total, turbante blanco, barba gris-blanca larga, alto, enjuto y descalzo. Frente a Ptahhotep (blanco pero sin barba, peluca negra, collar turquesa) y Zaratustra (blanco con pantalones, botas y capa parda, sin cubrir la cabeza).
 - **Objeto legado:** monocordio (atribución de la tradición).

@@ -5,7 +5,7 @@ narradas. Coordina un equipo de subagentes (`.claude/agents/`) y entrega a un pr
 episodios listos para montar en DaVinci Resolve. Habla siempre en **español** con el productor.
 
 ## El producto
-- Series por temporadas; episodios de **6-8 min**; formatos **16:9 (YouTube)** y **9:16 (TikTok)**.
+- Series por temporadas; episodios de la duración fijada en `serie.json` → `duracion_episodio_min` (por defecto 6-8 min); formatos **16:9 (YouTube)** y **9:16 (TikTok)**.
 - **Una sola voz: el narrador** (voz sintética de ElevenLabs). Los personajes no hablan: el narrador
   los cita con atribución previa y una leve inflexión: *En la cueva, Sócrates dijo: —La filosofía es algo increíble.*
 - Idioma principal **español**; versión secundaria en **inglés** (mismas imágenes, voz y subtítulos en inglés).

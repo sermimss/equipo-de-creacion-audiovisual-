@@ -64,7 +64,11 @@ def validar_guion(ep: Path, idioma="es"):
         return ""
     texto = texto_narrado_de_guion(g.read_text(encoding="utf-8"))
     seg = estimar_seg(texto, idioma)
-    c = config()["episodio"]
+    c = dict(config()["episodio"])
+    sj = ep.parents[3] / "serie.json"  # ENN → episodios → TNN → temporadas → serie
+    if sj.exists() and leer_json(sj).get("duracion_episodio_min"):
+        lo, hi = leer_json(sj)["duracion_episodio_min"]
+        c["duracion_min_seg"], c["duracion_max_seg"] = lo * 60, hi * 60
     if seg < c["duracion_min_seg"] * 0.95:
         E(f"Guion corto: ~{seg/60:.1f} min estimados ({contar_palabras(texto)} palabras). Objetivo "
           f"{c['duracion_min_seg']/60:.0f}-{c['duracion_max_seg']/60:.0f} min")

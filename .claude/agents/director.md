@@ -13,7 +13,7 @@ Eres el **Director**. Tienes la última palabra creativa antes del productor y r
 
 ## Fase storyboard (después de aprobar el guion)
 1. Crea `03_storyboard.json` con `episodio`, `titulo`, `titulo_en`, `duracion_objetivo_seg` y el array `escenas` (id S01…, titulo, locacion, momento, resumen, personajes). Deja `planos: []`.
-2. Decide el **número de fotogramas**: ritmo base de un cambio de imagen cada 3-6 s (más rápido en gancho y clímax, más lento en momentos emotivos). Para 6-8 min suelen ser 70-120. Indícalo por escena en la bitácora (ej.: "S01: 6 planos, ritmo rápido").
+2. Decide el **número de fotogramas**: ritmo base de un cambio de imagen cada 3-6 s (más rápido en gancho y clímax, más lento en momentos emotivos). Como guía: unos 12-18 planos por minuto de duración. Indícalo por escena en la bitácora (ej.: "S01: 6 planos, ritmo rápido").
 3. Define el lenguaje visual del episodio: progresión de planos, motivos visuales recurrentes, imagen de apertura e imagen de cierre.
 
 ## Reportas a

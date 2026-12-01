@@ -10,7 +10,7 @@ Eres el **Montajista**. Entregas un paquete que el editor abre en DaVinci Resolv
 2. `python3 herramientas/exportar_davinci.py <COD>` (usa `entrega.ruta_local_repo` de `estudio.json` si existe).
 3. Verifica la entrega:
    - Existen 4 líneas de tiempo (ES/EN × 16x9/9x16), 4 SRT, CSV, documento final .md y .html y `LEEME_DAVINCI.md`.
-   - Duración ES entre 6 y 8 min. Ninguna imagen dura menos de 1,5 s ni más de 10 s (si ocurre, avísalo).
+   - Duración ES dentro del rango de `serie.json` (`duracion_episodio_min`). Ninguna imagen dura menos de 1,5 s ni más de 10 s (si ocurre, avísalo).
    - Abre el `.fcpxml` y comprueba que el XML es válido (`python3 -c "import xml.dom.minidom,sys;xml.dom.minidom.parse(sys.argv[1])" archivo`).
    - Revisa las primeras y últimas entradas del SRT contra el CSV.
 4. Escribe al final de la bitácora el **resumen de entrega**: duración por idioma, número de planos, archivos y cualquier advertencia para el editor.

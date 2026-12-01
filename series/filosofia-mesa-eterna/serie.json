@@ -1,0 +1,23 @@
+{
+  "slug": "filosofia-mesa-eterna",
+  "titulo": "FILOSOFÍA: La mesa eterna de las ideas",
+  "titulo_en": "PHILOSOPHY: The Eternal Table of Ideas",
+  "logline": "190 pensadores. 12 temporadas. Una mesa. Una conversación que atraviesa miles de años.",
+  "genero": "Documental histórico, filosófico, económico y cinematográfico",
+  "publico": "Amplio, todas las edades; foco en adultos jóvenes curiosos",
+  "plataformas": [
+    "YouTube 16:9",
+    "TikTok 9:16"
+  ],
+  "duracion_episodio_min": [
+    8,
+    12
+  ],
+  "idioma_principal": "es",
+  "idiomas_secundarios": [
+    "en"
+  ],
+  "lema": "Los hombres mueren. Los imperios desaparecen. Las fortunas cambian de dueño. Pero las grandes preguntas nunca abandonan la mesa.",
+  "total_episodios_previstos": 190,
+  "total_temporadas_previstas": 12
+}

@@ -1,0 +1,16 @@
+{
+  "numero": 1,
+  "titulo": "",
+  "premisa": "",
+  "episodios": [
+    {
+      "numero": 1,
+      "codigo": "T01E01",
+      "titulo": "La cena que nunca terminó",
+      "sinopsis": "",
+      "personajes": [],
+      "locaciones": [],
+      "tipo": "piloto"
+    }
+  ]
+}

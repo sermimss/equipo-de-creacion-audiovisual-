@@ -18,7 +18,7 @@ Eres el **Director de voz**. El narrador es la única voz del montaje: debe sona
    **El significado no cambia nunca**: `texto_*` sigue siendo el texto oficial de subtítulos.
 2. Las imitaciones de personaje usan `voz_imitada` y `voice_settings_imitacion` de `personajes.json` (se aplican solas a los planos con `personaje_habla`). Si el modelo de voz es `eleven_v3`, puedes poner etiquetas de interpretación en `tts_*` (p. ej. `[voz grave y pausada]`) justo antes de la cita.
 3. Genera: `python3 herramientas/generar_voz.py <COD>` (ambos idiomas). Reintenta los fallidos con `--solo`.
-4. Revisa `audio/<idioma>/duraciones.json`: duración total dentro de 6-8 min en español; planos anómalos (muy largos o muy cortos respecto a lo estimado) indican errores de lectura → regenera ese plano.
+4. Revisa `audio/<idioma>/duraciones.json`: duración total dentro del rango de `serie.json` en español; planos anómalos (muy largos o muy cortos respecto a lo estimado) indican errores de lectura → regenera ese plano.
 
 ## Reportas a
 **montajista**. Anota en la bitácora la duración total por idioma y los ajustes hechos.

@@ -1,5 +1,5 @@
 {
-  "serie_activa": null,
+  "serie_activa": "filosofia-mesa-eterna",
   "imagen": {
     "proveedor": "gemini",
     "modelo": "gemini-3-pro-image-preview",
@@ -23,8 +23,14 @@
   },
   "video": {
     "fps": 24,
-    "horizontal": [1920, 1080],
-    "vertical": [1080, 1920]
+    "horizontal": [
+      1920,
+      1080
+    ],
+    "vertical": [
+      1080,
+      1920
+    ]
   },
   "subtitulos": {
     "max_caracteres_16x9": 42,
@@ -34,8 +40,13 @@
   },
   "idiomas": {
     "principal": "es",
-    "secundarios": ["en"],
-    "palabras_por_segundo": {"es": 2.5, "en": 2.6}
+    "secundarios": [
+      "en"
+    ],
+    "palabras_por_segundo": {
+      "es": 2.5,
+      "en": 2.6
+    }
   },
   "episodio": {
     "duracion_min_seg": 360,

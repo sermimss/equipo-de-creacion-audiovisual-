@@ -14,7 +14,19 @@
         "ptahhotep"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "palacio_menfis_reino_antiguo",
+        "valle_nilo",
+        "bosque_ashram_vedico",
+        "ciudad_china_zhou",
+        "agora_atenas_clasica",
+        "mileto_puerto_arcaico",
+        "scriptorium_monasterio",
+        "aula_universidad_medieval",
+        "fabrica_textil_industrial",
+        "calle_revolucion_paris",
+        "parque_bolsa",
+        "metropoli_red_digital"
       ],
       "tentativo": false,
       "tipo": "piloto"
@@ -30,7 +42,10 @@
         "enheduanna"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "palacio_menfis_reino_antiguo",
+        "valle_nilo",
+        "mesopotamia_ciudad_canal"
       ],
       "tentativo": true
     },
@@ -44,7 +59,8 @@
         "hammurabi"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "mesopotamia_ciudad_canal"
       ],
       "tentativo": true
     },
@@ -58,7 +74,9 @@
         "ipuur"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "valle_nilo",
+        "palacio_menfis_reino_antiguo"
       ],
       "tentativo": true
     },
@@ -72,7 +90,8 @@
         "amenemope"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "valle_nilo"
       ],
       "tentativo": true
     },
@@ -86,7 +105,8 @@
         "zaratustra"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "estepa_irani"
       ],
       "tentativo": true
     },
@@ -100,7 +120,8 @@
         "uddalaka_aruni"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "bosque_ashram_vedico"
       ],
       "tentativo": true
     },
@@ -114,7 +135,8 @@
         "yajnavalkya"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "corte_janaka_videha"
       ],
       "tentativo": true
     },
@@ -129,7 +151,8 @@
         "yajnavalkya"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "corte_janaka_videha"
       ],
       "tentativo": true
     },
@@ -144,7 +167,8 @@
         "yajnavalkya"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "bosque_ashram_vedico"
       ],
       "tentativo": true
     },
@@ -158,7 +182,8 @@
         "hesiodo"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "campos_grecia_arcaica"
       ],
       "tentativo": true
     },
@@ -172,7 +197,8 @@
         "guan_zhong"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "ciudad_china_zhou"
       ],
       "tentativo": true
     },
@@ -186,7 +212,8 @@
         "solon"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "campos_grecia_arcaica"
       ],
       "tentativo": true
     },
@@ -200,7 +227,8 @@
         "tales"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "mileto_puerto_arcaico"
       ],
       "tentativo": true
     },
@@ -214,7 +242,8 @@
         "anaximandro"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "mileto_puerto_arcaico"
       ],
       "tentativo": true
     },
@@ -228,7 +257,8 @@
         "pitagoras"
       ],
       "locaciones": [
-        "mesa_eterna"
+        "mesa_eterna",
+        "costa_magna_grecia"
       ],
       "tentativo": true
     }

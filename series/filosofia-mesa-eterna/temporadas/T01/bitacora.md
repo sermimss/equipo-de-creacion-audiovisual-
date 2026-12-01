@@ -99,3 +99,55 @@
   3. Rigor de objetos: el hierro de Guan Zhong es posible pero raro en el siglo VII a. C. en China; propongo como alternativa una medida de bronce para el grano. Para Yajnavalkya propongo "piezas de oro atadas al cuerno" en vez de "lámina", por fidelidad a BU 3.1.
   4. ¿Acepta los campos extra `tentativo` y `objeto_legado` en `personajes.json`?
   5. Lista de invitados: las 15 fichas tentativas se ajustarán cuando el productor confirme o sustituya nombres.
+
+### [2026-12-01] escenografo → director-arte
+- **Qué hice:** definí en `locaciones.json` 17 locaciones: la locación permanente `mesa_eterna` y 16 "mundos" de época. Cada mundo sirve a la vez de inserto (imagen de época sin mesa), de origen del invitado y de entorno alrededor de la mesa (R11). Asigné las locaciones de los 16 episodios en `temporada.json` y `temporada.md`, cada una con su justificación: función, contraste con los episodios vecinos e imagen para redes.
+- **Archivos que produje/modifiqué:**
+  - `series/filosofia-mesa-eterna/locaciones.json` (17 entradas).
+  - `series/filosofia-mesa-eterna/temporadas/T01/temporada.json` (sólo el campo `locaciones` de E01-E16).
+  - `series/filosofia-mesa-eterna/temporadas/T01/temporada.md` (sólo la línea "Locaciones" de cada episodio).
+- **Locaciones:**
+  | id | Uso | T01 | Reutilización prevista |
+  |---|---|---|---|
+  | mesa_eterna | base | E01-E16 | los 190 episodios |
+  | valle_nilo | inserto/entorno | E01, E02, E04 (crisis), E05 | — |
+  | palacio_menfis_reino_antiguo | inserto/entorno | E01, E02, E04 | — |
+  | mesopotamia_ciudad_canal (tentativo) | entorno | E02 (noche), E03 (mediodía) | — |
+  | estepa_irani (tentativo) | entorno | E06 | — |
+  | bosque_ashram_vedico | inserto/entorno | E01, E07, E10 | T02 (Buda, Mahavira) |
+  | corte_janaka_videha (tentativo) | entorno | E08, E09 | — |
+  | campos_grecia_arcaica (tentativo) | entorno | E11, E13 (con horoi) | — |
+  | ciudad_china_zhou | inserto/entorno | E01, E12 | T02, T03 |
+  | mileto_puerto_arcaico | inserto/entorno | E01, E14 (día), E15 (noche) | T02 |
+  | costa_magna_grecia (tentativo) | entorno | E16 | T02 (Elea, Agrigento) |
+  | agora_atenas_clasica | inserto | E01 | T02, T03 |
+  | scriptorium_monasterio | inserto | E01 | T05, T06 |
+  | aula_universidad_medieval | inserto | E01 | T06, T07 |
+  | fabrica_textil_industrial | inserto | E01 | T10, T11 |
+  | calle_revolucion_paris | inserto | E01 | T09, T10 |
+  | parque_bolsa | inserto | E01 | T11, T12 |
+  | metropoli_red_digital | inserto | E01 | T12 |
+- **Decisiones tomadas y por qué:**
+  - **Una sola mesa, sin variantes.** Descarté `mesa_eterna_vacia`: dos placas de la misma mesa acabarían separándose visualmente, y la diferencia entre el piloto y el resto de la serie es de *estado*, no de lugar. Sillas usadas (R6), objetos legados (R13), ecos (R9) y la regla de luz del bodegón (R12) van a `continuidad.md`. La placa muestra un estado neutro: silla central vacía, sillas sin estrenar a la derecha e izquierda en sombra.
+  - **La evolución por épocas se resuelve por capas, no con locaciones compuestas.** La herramienta admite una sola `locacion` por plano. Por eso, los planos de mesa con mundo usan `locacion = mesa_eterna`, añaden la placa del mundo en `referencias_extra` (`referencias/locaciones/<id>.jpg`) y escriben en `prompt_visual` la **fórmula de entorno** fija (en inglés, en `mesa_eterna.notas`) con el campo `entorno_mesa` del mundo. Los planos históricos sin mesa usan directamente el id del mundo. Así la mesa nunca cambia (R4) y cada mundo se dibuja una sola vez para toda la serie. Regla de luz: el mundo sólo tiñe el fondo y como mucho perfila al invitado; la llama sigue siendo la luz principal sobre la mesa.
+  - **La mesa es una línea del tiempo.** Las sillas están sólo en el lado lejano, de cara a cámara, y el lado cercano es el sitio del espectador. A la izquierda queda el pasado (en penumbra) y a la derecha el futuro, que termina en la silla metálica (n.º 190), apenas un brillo al fondo. La puerta es una rendija de luz al fondo, detrás y a la derecha de la silla presente: el invitado llega desde el futuro y, al irse, camina hacia la izquierda y se pierde en la oscuridad. En el piloto, a la izquierda de Ptahhotep la mesa sigue desnuda.
+  - **Equivalente en 9:16 (lo pidió el planeador):** un eje de profundidad. La cámara mira a lo largo de la mesa desde el presente hacia el futuro, con las sillas vacías perdiéndose hacia arriba. Sólo la partida se filma mirando hacia el pasado. En los recortes desde 16:9, `foco_vertical` ~0.5 sobre la llama o el invitado, y un indicio de silla usada en el borde izquierdo.
+  - **Llama:** en un cuenco llano de piedra oscura, sin mecha ni combustible visibles, para que no la fije ninguna época. En los mundos evito hogueras en plano general para que nada compita con ella.
+  - **Bodegón y objetos legados no se mezclan.** El bodegón va por la línea central de la mesa y cada objeto legado va en el puesto de su silla, entre la silla y la línea central, siempre en la misma posición. Cada puesto mide un brazo de ancho. Quité los papiros del bodegón iluminado para que no se confundan con el rollo de Ptahhotep.
+  - **Campos extra** en `locaciones.json`: `tipo`, `usos`, `entorno_mesa`, `aparece_en`, `tentativo` y `notas` (rigor). No cambian ningún campo del esquema y ninguna herramienta los lee. Las descripciones no incluyen personas, porque la placa se genera sin personajes; las multitudes (ágora, fábrica, bolsa) se describen en cada plano.
+  - **Momento por episodio** para separar visualmente a los vecinos que comparten mundo: Ur de noche (dios Luna) frente a Babilonia a mediodía (Shamash); la corte de Janaka a mediodía (E08) frente al atardecer (E09); Mileto de día (Tales) frente a la noche estrellada (Anaximandro).
+- **Propuestas para el supervisor de continuidad** (a registrar en `continuidad.md`; no lo he tocado):
+  - Estado inicial de la mesa (E01): ninguna silla usada; a la izquierda de la silla de Ptahhotep, mesa desnuda; del bodegón, sólo platos de barro y copas de barro o piedra iluminados; monedas, rollos, libros, relojes y máquinas en silueta; la silla metálica es el último brillo a la derecha.
+  - Variantes de mundo: `valle_nilo` en crisis (E04: campos abandonados, graneros reventados, humo) y en crecida o cosecha del Reino Nuevo (E05: mojones, cuerdas de agrimensor, shaduf permitido sólo aquí); `campos_grecia_arcaica` en el Ática (E13: horoi plantados que desaparecen al final, Acrópolis con templo arcaico y sin Partenón); `mesopotamia_ciudad_canal` sin zigurat de tres pisos en E02 y con zigurat en E03.
+  - Objetos con estado congelado (lo anotó el diseñador): el nivel de agua del cuenco de Uddalaka y la rama de olivo de Tales, siempre fresca.
+- **Lo que el siguiente debe cuidar:**
+  - **Director de arte:** `estilo.json` sigue vacío. Mi iluminación base es una sola fuente cálida y pequeña con negros profundos; los mundos tienen luces muy distintas (sol egipcio, luna, loess, LED). Conviene que el estilo fije cómo conviven la llama cálida y un fondo de otra temperatura. Revise también si acepta los hilos de luz simbólicos de `metropoli_red_digital`.
+  - **Ilustrador (placas):** generar primero `mesa_eterna` y aprobarla antes que el resto; es la placa más importante de la serie. Las placas de los mundos van sin mesa. Ninguna placa puede llevar texto legible: jeroglíficos, cuneiforme, caracteres chinos, pizarras de bolsa y pantallas sólo como marcas ilegibles o luz abstracta.
+  - **Diseñador de personajes:** los objetos legados pequeños (las dos puntas de flecha de Gargi, el cálamo de Enheduanna, la pesa-pato de Hammurabi) se perderán en la penumbra izquierda; necesitan un contorno reconocible o algo debajo (un paño, una tablilla) que los haga legibles como silueta.
+  - **Director de cámara (fase storyboard):** respetar los ejes (entradas por la derecha, salidas por la izquierda; 9:16 en profundidad) y la llama siempre entre la cámara y la silla presente.
+- **Dudas abiertas para el Showrunner/productor:**
+  1. **Sillas sólo en el lado lejano** (el espectador ocupa el lado vacío de la mesa). ¿Lo aprueba? Es la base de toda la composición.
+  2. **El montaje del piloto** («Al principio habrá campos, ríos…»). Opción A: insertos a pantalla completa, sin mesa; respeta literalmente R11 («en el piloto sólo hay oscuridad»). Opción B, más memorable para redes: el mismo plano fijo de la mesa con los mundos apareciendo y fundiéndose detrás uno tras otro, del Nilo a la red, para volver a negro; exige matizar R11 como "anticipo". Recomiendo la B si el Showrunner acepta la excepción.
+  3. **Final de temporada (E16): «suenan varias puertas a la vez» choca con R4** (una única puerta). Propuesta: una sola rendija de luz visible y varios sonidos de puerta desde distintos puntos de la oscuridad. Necesita decisión.
+  4. ¿Acepta la puerta al fondo a la derecha (lado del futuro) y la llama en un cuenco de piedra en vez de directamente sobre la madera?
+  5. La sección 5 de la biblia (resumen de locaciones) está vacía; la rellena el Showrunner a partir de `locaciones.json` si aprueba esta propuesta.

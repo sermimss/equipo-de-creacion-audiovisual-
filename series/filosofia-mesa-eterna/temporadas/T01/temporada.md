@@ -40,7 +40,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «Imagina una mesa.» sobre la llama en negro (el productor ya lo propone).
 - Gancho final hacia el siguiente: Ptahhotep se sienta; «Bienvenidos a FILOSOFÍA: La mesa eterna de las ideas» (fijo). E02 abre con su enseñanza y su despedida.
 - Personajes: ptahhotep
-- Locaciones: mesa_eterna (sugerida; el escenógrafo decide)
+- Locaciones: mesa_eterna (todo el episodio; alrededor sólo oscuridad, R11) · insertos sin mesa para el montaje: palacio_menfis_reino_antiguo, valle_nilo, bosque_ashram_vedico, ciudad_china_zhou, agora_atenas_clasica, mileto_puerto_arcaico, scriptorium_monasterio, aula_universidad_medieval, fabrica_textil_industrial, calle_revolucion_paris, parque_bolsa, metropoli_red_digital. *Justificación del escenógrafo:* la mesa en negro presenta el mundo sin distracciones y deja el primer "disolverse de las paredes" para E02. Los insertos ilustran los dos pasajes del borrador («Algunas hablaron desde…» y «Al principio habrá campos…») con mundos que se reutilizan en toda la serie; palacio_menfis acompaña los «pasos de palacio» de Ptahhotep antes de que se abra la puerta. Imágenes para redes: la llama sola en negro; el plano a lo largo de la mesa hasta el brillo de la silla metálica; la secuencia de mundos (de la luz cálida del Nilo a las luces frías de la red).
 - Rigor: el borrador dice que Ptahhotep «ha visto a funcionarios enriquecerse…»; es licencia del narrador, coherente con las máximas que condenan la codicia. El guion debe decir en algún momento que la autoría de las Máximas es atribuida (RD5).
 - Objeto legado (propuesta): el rollo de papiro que trae, atado y sellado con barro (se deja en E02).
 
@@ -50,7 +50,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «Hace 4.300 años, una mujer hizo algo que nadie había hecho antes: firmar.»
 - Gancho final: una pesa de piedra con forma de pato sobre la mesa: alguien viene a poner precio a la justicia.
 - Personajes: ptahhotep, enheduanna
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno de Ptahhotep: palacio_menfis_reino_antiguo y valle_nilo (dorado, atardecer) → se disuelve en oscuridad → entorno de Enheduanna: mesopotamia_ciudad_canal de noche (templo del dios Luna en Ur). *Justificación:* por primera vez la oscuridad se convierte en mundo (el gancho visual que el piloto prometió); del oro de Egipto a la plata de la luna, dos mundos y dos luces en un mismo episodio. Imagen para redes: la mesa con el Nilo apareciendo detrás.
 - Rigor: atribución de los himnos debatida por algunos especialistas; las copias conservadas son de época paleobabilónica, siglos posteriores.
 - Objeto legado: cálamo de caña para escribir sobre arcilla.
 
@@ -60,7 +60,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «Ojo por ojo… pero sólo si el ojo era de alguien de tu misma clase.»
 - Gancho final: en Egipto, un sabio contempla con horror cómo los pobres se han vuelto ricos.
 - Personajes: hammurabi (ecos posibles: ptahhotep)
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: mesopotamia_ciudad_canal a mediodía (Babilonia/Sippar). *Justificación:* el mismo mundo que el final de E02 pero de la noche al sol vertical: de la Luna de Enheduanna a Shamash, dios Sol y de la justicia, que entrega la ley. Imagen para redes: una estela negra bajo un sol que no deja sombras (marcas cuneiformes ilegibles).
 - Rigor: no es el primer código (Ur-Namma es anterior); la estela está en el Louvre; "ojo por ojo" debe citarse con la ley concreta.
 - Objeto legado: pesa de piedra mesopotámica en forma de pato.
 
@@ -70,7 +70,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «Mira: el que no tenía ni un par de sandalias ahora posee riquezas.» (paráfrasis o cita verificada)
 - Gancho final: un escriba mide linderos de campos con una cuerda: viene a hablar de propiedad.
 - Personajes: ipuur
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: valle_nilo en estado de crisis (campos abandonados, graneros reventados, polvo y humo; variante registrada en continuidad.md) + palacio_menfis_reino_antiguo como sala del rey genérica. *Justificación:* el espectador en serie reconoce el valle fértil de E02 trastornado: el mundo al revés se cuenta con el mismo lugar. Luz gris y polvorienta entre el oro de E02 y el verde de E05. Imagen para redes: el valle del Nilo bajo humo, con las pirámides intactas al fondo.
 - Rigor: Papiro de Leiden I 344, copia del Reino Nuevo; datación de la composición discutida; NO vincularlo con el Éxodo ni presentarlo como crónica histórica.
 - Objeto legado: jarra de grano rota.
 
@@ -80,7 +80,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: una piedra de lindero que alguien desplaza de noche.
 - Gancho final: en las montañas de Irán, alguien divide el mundo en verdad y mentira.
 - Personajes: amenemope
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: valle_nilo en crecida/cosecha, con mojones de piedra y cuerdas de agrimensor (Reino Nuevo: shaduf permitido; variante en continuidad.md). *Justificación:* el valle recupera el verde tras la crisis de E04; el lindero es el tema y el paisaje lo muestra. Imagen para redes: una bandada de gansos levantando el vuelo sobre los campos («las riquezas tienen alas»).
 - Rigor: papiro BM EA 10474; datación aproximada (Reino Nuevo tardío / Tercer Período Intermedio); el paralelo con Proverbios 22-24 es consenso, la dirección de la influencia se presenta con prudencia.
 - Objeto legado: cuerda de agrimensor anudada.
 
@@ -90,7 +90,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «Hay un hombre del que no sabemos ni el siglo en que vivió. Y aun así, sus palabras han llegado hasta hoy.»
 - Gancho final: en la India, un padre echa sal en un vaso de agua y le pide a su hijo que la encuentre.
 - Personajes: zaratustra
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: estepa_irani al amanecer (tentativo). *Justificación:* primer mundo sin arquitectura ni fecha, coherente con un pensador sin siglo seguro; frío, viento y cielo abierto tras los valles cerrados de Egipto y Mesopotamia. Imagen para redes: el viento dobla la hierba de la estepa y la llama de la mesa no se mueve (el mundo nunca toca la mesa, R11).
 - Rigor: datación muy incierta (horquilla amplia de siglos); el Avesta se fijó por escrito siglos después; distinguir los Gathas atribuidos de textos posteriores. Anunciar (sin confundir) que otro "Zaratustra", el de Nietzsche, llegará mucho después.
 - Objeto legado: haz de varillas rituales (barsom).
 
@@ -100,7 +100,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: un vaso de agua: «Aquí dentro hay algo que no puedes ver.»
 - Gancho final: un rey ofrece mil vacas con oro en los cuernos a quien sea el más sabio.
 - Personajes: uddalaka_aruni
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: bosque_ashram_vedico a mediodía, húmedo y verde. *Justificación:* el saber que se transmite de padre a hijo fuera del palacio; verde y humedad tras la estepa fría. Imagen para redes: el cuenco de agua con sal junto a la llama, con el bosque reflejado en el agua.
 - Rigor: Chandogya Upanishad 6; datación aproximada (mediados del I milenio a. C.); transmisión oral.
 - Objeto legado: cuenco de agua con sal.
 
@@ -110,7 +110,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «El sabio se llevó el premio antes de demostrar que era sabio.»
 - Gancho final: entre los presentes, una mujer se pone en pie con dos preguntas "afiladas como flechas".
 - Personajes: yajnavalkya
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: corte_janaka_videha a mediodía (tentativo). *Justificación:* el saber sale del bosque y entra en la corte, donde se compite por un premio; sol pleno y destellos de oro. Imagen para redes de la temporada: mil vacas blancas con oro en los cuernos hasta perderse de vista detrás de la mesa.
 - Rigor: Brihadaranyaka Upanishad 3-4; la escena es literaria (no crónica); "oro" en los cuernos según el texto, no "monedas" si la traducción no lo dice: verificar.
 - Objeto legado: cuerno de vaca con lámina de oro.
 
@@ -120,7 +120,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «—Gargi, no preguntes demasiado, o se te caerá la cabeza.» (cita a verificar en traducción)
 - Gancho final: Yajnavalkya decide repartir sus bienes entre sus dos esposas antes de irse al bosque.
 - Personajes: gargi, yajnavalkya (eco)
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: corte_janaka_videha al caer la tarde, con lámparas de barro (tentativo). *Justificación:* es el mismo debate, así que el mismo lugar; la luz que cae acompaña la amenaza («se te caerá la cabeza») y separa visualmente E09 de E08. Imagen para redes: la silueta de Gargi recortada contra el patio dorado, el eco de Yajnavalkya en penumbra.
 - Rigor: Brihadaranyaka Upanishad 3.6 y 3.8; la advertencia es amenaza retórica en el texto, no un castigo histórico.
 - Objeto legado: dos puntas de flecha.
 
@@ -130,7 +130,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «Le ofrecieron la mitad de una fortuna. Y ella contestó con una pregunta.»
 - Gancho final: en Grecia, un campesino pierde un pleito contra su hermano ante unos jueces comprados.
 - Personajes: maitreyi, yajnavalkya (eco)
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: bosque_ashram_vedico al atardecer (el bosque al que se retira Yajnavalkya). *Justificación:* el bloque indio se cierra volviendo al bosque de E07: de la corte y su oro a la renuncia; luz baja y cálida de despedida. Imagen para redes: el brazalete de oro sin estrenar sobre la madera oscura, con el bosque detrás.
 - Rigor: Brihadaranyaka Upanishad 2.4 y 4.5; dos versiones del diálogo.
 - Objeto legado: brazalete de oro dejado a un lado, sin estrenar.
 
@@ -140,7 +140,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «Hace 2.700 años, un hombre perdió un juicio contra su hermano. Y escribió el primer gran poema sobre el trabajo.»
 - Gancho final: en China, un ministro llena los graneros del Estado.
 - Personajes: hesiodo
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: campos_grecia_arcaica en invierno, luz gris (Ascra, al pie del Helicón; tentativo). *Justificación:* la justicia vista desde abajo: una era de trilla y un arado en lugar de palacios; el frío mediterráneo rompe con el verde cálido de la India. Imagen para redes: la hoz de hierro sobre la mesa y, detrás, un campo pedregoso bajo un cielo de tormenta.
 - Rigor: datación aproximada (c. 700 a. C.); el pleito se conoce sólo por el poema.
 - Objeto legado: hoz de hierro.
 
@@ -150,7 +150,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: un puñado de sal: «Quien controla esto controla un reino.»
 - Gancho final: en Atenas, los campos están llenos de piedras que marcan deudas.
 - Personajes: guan_zhong
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: ciudad_china_zhou (Linzi, capital de Qi) con luz amarilla de polvo de loess. *Justificación:* el Estado como administrador de la riqueza: murallas y graneros frente al campo familiar de Hesíodo; es la misma locación del inserto «caminos de China» del piloto (premio al que ve en serie). Imagen para redes: un puñado de sal cayendo junto a la llama, con los graneros alzándose tras la muralla.
 - Rigor: el *Guanzi* se compiló siglos después (s. IV-I a. C.); decir "atribuido"; las monedas de bronce chinas se tratan con cuidado de fechas.
 - Objeto legado: saquito de sal junto a una pieza de hierro.
 
@@ -160,7 +160,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «¿Qué pasaría si mañana se borraran todas las deudas?»
 - Gancho final: en Mileto, un sabio al que se burlaban por pobre decide demostrar que podría hacerse rico.
 - Personajes: solon
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: campos_grecia_arcaica en el Ática, al alba, con mojones de hipoteca (horoi) plantados en los campos que desaparecen al final; a lo lejos, la roca de la Acrópolis sin Partenón (variante en continuidad.md; tentativo). *Justificación:* clímax: el mismo paisaje de Hesíodo, ahora cubierto de deudas; cuando Solón las cancela, el campo se vacía de piedras. Imagen para redes: un campo sembrado de piedras de deuda y, en el siguiente plano, el mismo campo limpio.
 - Rigor: conocemos sus poemas por fragmentos citados por Aristóteles y Plutarco; ¡atención! Atenas aún no acuñaba moneda en tiempos de Solón: hablar de deudas en especie y medidas de grano, no de monedas atenienses.
 - Objeto legado: piedra de hipoteca (horos) arrancada.
 
@@ -170,7 +170,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «El primer filósofo griego también fue, según una anécdota, el primero en acaparar un mercado.»
 - Gancho final: su discípulo mira el cielo y habla de una "injusticia" que las cosas deben pagar.
 - Personajes: tales
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: mileto_puerto_arcaico a pleno sol, con olivares y prensas de aceite. *Justificación:* tras la tierra y la deuda, el mar y el comercio: la luz más brillante de la temporada para el nacimiento de la explicación sin dioses; es el inserto de «ciudades comerciales» del piloto. Imagen para redes: el puerto azul detrás de la mesa y la rama de olivo junto a la llama.
 - Rigor: no dejó escritos; anécdotas por Aristóteles (*Política* I) y Platón (*Teeteto*, el pozo); la predicción del eclipse (Heródoto) es discutida.
 - Objeto legado: rama de olivo con aceitunas.
 
@@ -180,7 +180,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «La frase más antigua de la filosofía griega habla de deudas.»
 - Gancho final: en el sur de Italia, una comunidad comparte sus bienes y venera los números.
 - Personajes: anaximandro
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: mileto_puerto_arcaico de noche, bajo un cielo estrellado. *Justificación:* maestro y discípulo comparten ciudad; el cambio de día a noche separa los episodios y lleva la justicia de la ciudad al cosmos. Imagen para redes: el gnomon sobre la mesa y la bóveda estrellada sobre el puerto.
 - Rigor: único fragmento, transmitido por Simplicio (s. VI d. C.) a partir de Teofrasto; se discute qué palabras son suyas.
 - Objeto legado: gnomon (varilla de reloj de sol).
 
@@ -190,7 +190,7 @@ El productor no ha entregado todavía una premisa específica de la temporada 1.
 - Gancho de apertura sugerido: «Del hombre que más influyó en las matemáticas antiguas no conservamos ni una sola línea escrita por él.»
 - Gancho final (de temporada): la llama se agita y suenan varias puertas a la vez: Grecia, China, India (era axial, T02). Ecos en penumbra de los 16 invitados en plano general.
 - Personajes: pitagoras
-- Locaciones: mesa_eterna
+- Locaciones: mesa_eterna; entorno: costa_magna_grecia del atardecer a la noche (Crotona; tentativo). Final de temporada: el entorno se disuelve y queda la mesa en negro con las 16 sillas usadas y sus objetos a la izquierda, en plano general. *Justificación:* cierre mirando al cielo (orden del cosmos, armonía); el mar y el templo arcaico abren el horizonte hacia la Magna Grecia de T02. Imagen para redes: la mesa con dieciséis objetos legados y los ecos en penumbra.
 - Rigor: fuentes tardías (Aristóteles habla de "los llamados pitagóricos"; Jámblico y Porfirio, s. III-IV d. C.); "todo es número" es una fórmula de la tradición, no una cita suya; el teorema era conocido antes en Mesopotamia.
 - Objeto legado: monocordio (caja con una cuerda tensada).
 
